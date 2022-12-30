@@ -546,3 +546,5 @@ export default Home
   )
 }
 >>>>>>> 945a66b (Initial commit from Create Next App)
+
+export default Home
