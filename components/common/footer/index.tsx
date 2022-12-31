@@ -1,9 +1,6 @@
 import Link from 'next/link';
+import { navigation } from '../navbar/navigation';
 
-const navigation = [
-    { name: 'Blogs', href: '/blogs' },
-    { name: 'Portfolio', href: '/portfolios' },
-]
 
 const socialLinks = [
     {
