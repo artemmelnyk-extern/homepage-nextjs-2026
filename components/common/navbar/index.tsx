@@ -6,6 +6,8 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline';
 import { Fragment } from 'react';
 import {navigation} from './navigation';
 
+
+
 const Navbar = () => {
     return (
         <Popover>
