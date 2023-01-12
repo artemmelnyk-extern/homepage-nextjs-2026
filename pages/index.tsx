@@ -3,6 +3,8 @@ import Link from "next/link";
 import { BlogList } from '../components/blogs';
 import PortfolioList from '../components/portfolios/portfolioList';
 import { BaseLayout } from '../components/layouts';
+import { getFileNames } from '../lib/md';
+import { getDir } from '../lib/md';
 
 const navigation = [
   { name: 'Blogs', href: '/blogs' },
@@ -37,5 +39,16 @@ const Home: NextPage = () => {
     </BaseLayout>
   )
 }
+
+export const getStaticProps: GetStaticProps = () => {
+  const blogDir = getDir("/content/blogs");
+  const blogFileNames = getFileNames(blogDir);
+  console.log(blogFileNames);
+  return {
+    props: {}
+  }
+}
+
+
 
 export default Home
