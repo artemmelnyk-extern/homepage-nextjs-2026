@@ -3,9 +3,8 @@ import Link from "next/link";
 import { BlogList } from '../components/blogs';
 import PortfolioList from '../components/portfolios/portfolioList';
 import { BaseLayout } from '../components/layouts';
-import { getFileNames, getItemInPath } from '../lib/md';
-import { getDir } from '../lib/md';
-import { join } from 'path';
+import { getBlogFileNames, getBlog } from '../lib/md';
+
 
 const navigation = [
   { name: 'Blogs', href: '/blogs' },
@@ -42,14 +41,17 @@ const Home: NextPage = () => {
 }
 
 export const getStaticProps: GetStaticProps = () => {
-  const blogDir = getDir("/content/blogs");
-  const blogFileNames = getFileNames(blogDir);
-  
+  //
+
+  const blogFileNames = getBlogFileNames();
+
   blogFileNames.forEach((blogFileName) => {
-    const blogContent = getItemInPath(join(blogDir, blogFileName));
+    //
+
+    const blogContent = getBlog(blogFileName);
     console.log(blogContent);
   })
-  
+
   return {
     props: {}
   }
