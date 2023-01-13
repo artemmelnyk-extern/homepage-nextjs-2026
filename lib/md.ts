@@ -1,5 +1,8 @@
 import fs from"fs";
 import { join } from "path";
+import { Blog } from "../interfaces/Blog";
+import matter from "gray-matter";
+import { MarkdownItem } from "../interfaces/Markdown";
 
 const getDir = (path:string): string => {
     return join(process.cwd(), path);
@@ -15,13 +18,14 @@ const getBlogFileNames = (): string [] => {
     return getFileNames(BLOG_DIR);
 }
 
-const getItemInPath = (filePath:string): string => {
+const getItemInPath = (filePath:string): MarkdownItem => {
     const fileContent = fs.readFileSync(filePath, "utf-8");
-    return fileContent;
+    const {data, content} = matter(fileContent);
+    return {...data,content}  as MarkdownItem;
 }
 
-const getBlog = (fileName:string): string => {
-    const blog = getItemInPath(join(BLOG_DIR, fileName));
+const getBlog = (fileName:string): Blog => {
+    const blog = getItemInPath(join(BLOG_DIR, fileName)) as Blog;
 
     return blog;
 }
