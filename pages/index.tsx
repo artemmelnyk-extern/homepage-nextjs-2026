@@ -4,14 +4,19 @@ import { BlogList } from '../components/blogs';
 import PortfolioList from '../components/portfolios/portfolioList';
 import { BaseLayout } from '../components/layouts';
 import { getBlogs } from '../lib/blogs';
-
+import { Blog } from '../interfaces/Blog';
+import { GetStaticProps } from 'next'
 
 const navigation = [
   { name: 'Blogs', href: '/blogs' },
   { name: 'Portfolio', href: '/portfolios' },
 ]
 
-const Home: NextPage = () => {
+type Props = {
+  blogs: Blog[];
+}
+
+const Home: NextPage<Props>= ({blogs}) => {
   return (
     <BaseLayout>
       <h2
@@ -24,7 +29,7 @@ const Home: NextPage = () => {
         </Link>
       </h2>
 
-      <BlogList />
+      <BlogList blogs={blogs}/>
       <br></br>
       <h2
         className="text-2xl font-bold tracking-tight text-gray-900">
@@ -41,11 +46,9 @@ const Home: NextPage = () => {
 }
 
 export const getStaticProps: GetStaticProps = () => {
-  //
   const blogs = getBlogs();
-  console.log(blogs);
   return {
-    props: {}
+    props: {blogs}
   }
 }
 

@@ -3,7 +3,7 @@ title: Quantum computing for robotics
 description: Quantum computing for Robotics. Key advantages.
 author: Artem Melnyk
 authorImage: https://melnyk.fr/img/melnyk.jpg
-coverImage: "https://melnyk.fr/media/blog01/DALL·E 2023-01-12 21.07.20 - Robot plays with atoms and quantum.png"
+coverImage: "https://melnyk.fr/media/blog01/DALL%C2%B7E%202023-01-12%2021.07.20%20-%20Robot%20plays%20with%20atoms%20and%20quantum.png"
 date: "2023-01-13"
 ---
 Quantum computing is revolutionizing the field of robotics, enabling machines to perform tasks that were once thought impossible. This technology uses the principles of quantum mechanics to process information in ways that traditional computers cannot, making it ideal for solving complex problems and optimizing operations.
