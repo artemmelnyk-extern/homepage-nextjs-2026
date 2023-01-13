@@ -16,7 +16,7 @@ type Props = {
   blogs: Blog[];
 }
 
-const Home: NextPage<Props>= ({blogs}) => {
+const Home: NextPage<Props> = ({ blogs }) => {
   return (
     <BaseLayout>
       <h2
@@ -29,7 +29,7 @@ const Home: NextPage<Props>= ({blogs}) => {
         </Link>
       </h2>
 
-      <BlogList blogs={blogs}/>
+      <BlogList blogs={blogs} />
       <br></br>
       <h2
         className="text-2xl font-bold tracking-tight text-gray-900">
@@ -40,7 +40,6 @@ const Home: NextPage<Props>= ({blogs}) => {
           </a>
         </Link>
       </h2>
-      <PortfolioList />
     </BaseLayout>
   )
 }
@@ -48,7 +47,7 @@ const Home: NextPage<Props>= ({blogs}) => {
 export const getStaticProps: GetStaticProps = () => {
   const blogs = getBlogs();
   return {
-    props: {blogs}
+    props: { blogs }
   }
 }
 
