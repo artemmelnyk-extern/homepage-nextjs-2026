@@ -1,5 +1,5 @@
 import { Blog } from "@interfaces/Blog";
-import FunctionComponent from "react";
+import { FunctionComponent} from "react";
 import Image from "next/image";
 
 type Props = {
