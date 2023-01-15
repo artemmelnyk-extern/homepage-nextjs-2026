@@ -8,10 +8,21 @@ const getBlogFileNames = (): string[] => {
     return getFileNames(BLOG_DIR);
 }
 
+const getBlogsSlugs = () => {
+    return getBlogFileNames().map(fileName => fileName.replace(/\.md$/, ""));
+}
+
 const getBlog = (fileName: string): Blog => {
     const blog = getItemInPath(join(BLOG_DIR, fileName)) as Blog;
-    blog.slug = fileName.replace(".md", "");
+    blog.slug = fileName.replace(/\.md$/, "");
     return blog;
+}
+
+const getBlogBySlug = (slug: string) => {
+    const fileName = slug + ".md";
+    console.log(fileName);
+    
+    return getBlog(fileName);
 }
 
 const getBlogs = (): Blog[] => {
@@ -19,4 +30,4 @@ const getBlogs = (): Blog[] => {
     return getAllItems(names, getBlog) as Blog[];
 }
 
-export { getBlog, getBlogs, getBlogFileNames };
+export { getBlogs, getBlogFileNames, getBlogsSlugs, getBlogBySlug};
