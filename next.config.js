@@ -14,7 +14,6 @@ module.exports = nextConfig
 module.exports = {
   images: {
     loader: 'akamai',
-    //domains: ["tailwindui.com", "images.unsplash.com", "eincode.com", "thrangra.sirv.com", "melnyk.fr"],
     path: '.',
   },
 }
