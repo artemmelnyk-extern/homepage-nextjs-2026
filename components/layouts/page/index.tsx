@@ -40,7 +40,7 @@ const PageLayout: FunctionComponent<PropsWithChildren> = ({ children }) => {
 
                 </div>
                 {/* Navbar Ends */}
-                <div className="mx-auto max-w-2xl px-4 lg:max-w-7xl lg:px-8">
+                <div className="mx-auto max-w-2xl px-4 lg:max-w-7xl">
                     {children}
                 </div>
             </div>

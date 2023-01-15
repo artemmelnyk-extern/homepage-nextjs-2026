@@ -1,7 +1,7 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Blog } from '../../../interfaces/Blog';
+import { Blog } from '@interfaces/Blog';
 import { FunctionComponent } from 'react';
 
 type Props = {
