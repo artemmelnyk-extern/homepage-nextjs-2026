@@ -1,8 +1,13 @@
 import { MagnifyingGlassIcon } from "@heroicons/react/24/solid"
 import searchIndex from "@contet/search/index.json";
 import * as JsSearch from "js-search";
+import { useEffect } from "react";
 
 const ContentSearch = () => {
+
+  useEffect(() => {
+    
+  }, [])
   return (
     <>
       <label htmlFor="search" className="sr-only">
