@@ -5,9 +5,6 @@ import { useEffect } from "react";
 
 const ContentSearch = () => {
 
-  useEffect(() => {
-    
-  }, [])
   return (
     <>
       <label htmlFor="search" className="sr-only">

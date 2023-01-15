@@ -1,7 +1,6 @@
 import type { NextPage } from 'next'
 import Link from "next/link";
 import { BlogList } from '@components/blogs';
-import { PortfolioList } from '@components/portfolios/portfolioList';
 import { BaseLayout } from '@components/layouts';
 import { getBlogs } from '@lib/blogs';
 import { Blog } from '@interfaces/Blog';
