@@ -2,18 +2,20 @@
 const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
+  path: '.',
   images: {
     dangerouslyAllowSVG: true,
     domains: ["tailwindui.com", "images.unsplash.com", "eincode.com", "thrangra.sirv.com", "melnyk.fr"]
   }
 }
-/*
-module.exports = nextConfig
-*/
 
+module.exports = nextConfig
+
+/*
 module.exports = {
   images: {
     loader: 'akamai',
     path: '.',
   },
 }
+*/

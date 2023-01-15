@@ -27,9 +27,10 @@ const Home: NextPage<Props> = ({ blogs }) => {
           </a>
         </Link>
       </h2>
-
+      
       <BlogList blogs={blogs} />
       <br></br>
+      { false &&
       <h2
         className="text-2xl font-bold tracking-tight text-gray-900">
         Portfolios
@@ -39,6 +40,7 @@ const Home: NextPage<Props> = ({ blogs }) => {
           </a>
         </Link>
       </h2>
+      }
     </BaseLayout>
   )
 }
