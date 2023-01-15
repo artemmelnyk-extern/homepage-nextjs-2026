@@ -13,7 +13,7 @@ const BlogList: FunctionComponent<Props> = ({ blogs }) => {
             {blogs.map((blog) => (
                 <BlogItem
                     key={blog.slug}
-                    blogs={blogs} />
+                    blog={blog} />
             ))}
         </div>
 
