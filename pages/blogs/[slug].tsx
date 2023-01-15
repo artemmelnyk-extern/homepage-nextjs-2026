@@ -1,8 +1,10 @@
 import { Blog } from '@interfaces/Blog';
+import Image from 'next/image';
 import { getBlogBySlug, getBlogs } from '@lib/blogs';
-import { NextPage } from 'next/types'
+import { GetStaticPaths, GetStaticProps, NextPage } from 'next/types'
 import { PageLayout } from '../../components/layouts';
 import { getBlogsSlugs } from '@lib/blogs';
+import { ParsedUrlQuery } from 'querystring';
 
 type Props = {
     blog: Blog;
@@ -11,7 +13,7 @@ type Props = {
 const BlogDetail: NextPage<Props> = ({ blog }) => {
     return (
         <>
-            <PageLayout>
+            <PageLayout pageTitle={blog.title}>
                 <div className="w-2/3 m-auto">
                     {/* Blog Header Starts */}
                     <div className="blog-detail-header">
@@ -19,26 +21,26 @@ const BlogDetail: NextPage<Props> = ({ blog }) => {
                             <div className="flex items-center">
                                 <div className="flex-shrink-0">
                                     <a href="#">
-                                        <span className="sr-only">Author Name</span>
+                                        <span className="sr-only">{blog.authorName}</span>
                                         <div className="relative h-10 w-10 !mb-0" >
-                                            {/* <Image 
+                                            { <Image 
                         priority
                         layout="fill"
                         objectFit="cover"
                         className="rounded-full"
-                        src={authorImage} alt="" 
-                      /> */}
+                        src={blog.authorImage} alt="" 
+                      /> }
                                         </div>
                                     </a>
                                 </div>
                                 <div className="ml-3">
                                     <p className="text-sm font-medium text-gray-900 !mb-0">
                                         <a href="#" className="hover:underline">
-                                            Author Name
+                                        {blog.authorName}
                                         </a>
                                     </p>
                                     <div className="flex space-x-1 text-sm text-gray-500">
-                                        <time dateTime="{date}">2022-10-10</time>
+                                        <time dateTime={blog.date}>{blog.date}</time>
                                     </div>
                                 </div>
                             </div>
@@ -46,14 +48,14 @@ const BlogDetail: NextPage<Props> = ({ blog }) => {
                                 {/* Social Links Here */}
                             </div>
                         </div>
-                        <h1 className="font-bold text-4xl mb-1">My First Blog</h1>
-                        <h2 className="blog-detail-header-subtitle mb-2 text-xl text-gray-600">My first blog description</h2>
+                        <h1 className="font-bold text-4xl mb-1">{blog.title}</h1>
+                        <h2 className="blog-detail-header-subtitle mb-2 text-xl text-gray-600">{blog.description}</h2>
                         <div className="h-96 bg-black mx-auto w-full relative">
-                            {/* <Image
+                             <Image
                 priority
                 layout="fill"
                 objectFit="cover"
-                src={coverImage} alt=""/> */}
+                src={blog.coverImage} alt=""/>
                         </div>
                     </div>
                     {/* Blog Header Ends */}
@@ -67,8 +69,12 @@ const BlogDetail: NextPage<Props> = ({ blog }) => {
     )
 }
 
-export const getStaticProps = (context: any) => {
-    const { slug } = context.params;
+interface Params extends ParsedUrlQuery {
+    slug: string;
+}
+
+export const getStaticProps : GetStaticProps <Props, Params> = (context) => {
+    const { slug } = context.params!;
     const blog = getBlogBySlug(slug);
     
     return {
@@ -76,7 +82,7 @@ export const getStaticProps = (context: any) => {
     };
 };
 
-export const getStaticPaths = () => {
+export const getStaticPaths : GetStaticPaths = () => {
     const slugs = getBlogsSlugs();
     const paths = slugs.map(slug => ({ params: { slug } }));
     

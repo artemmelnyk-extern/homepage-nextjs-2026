@@ -8,13 +8,17 @@ const navigation = [
     { name: 'Portfolio', href: '/portfolios' },
 ]
 
-const PageLayout: FunctionComponent<PropsWithChildren> = ({ children }) => {
+type Props = {
+    pageTitle: string;
+}
+
+const PageLayout: FunctionComponent<PropsWithChildren<Props>> = ({ children, pageTitle }) => {
     return (
         <>
             <div className="mx-auto max-w-7xl px-4 space-y-8 sm:px-6 lg:px-8">
 
                 <Head>
-                    <title>Melnyk Artem - Homepage - Resume</title>
+                    <title>{pageTitle}</title>
                     <meta name="ahrefs-site-verification" content="808332d621d8fe8f1e39d63122f45375572d8eca3c016934a4dd5376a32d0e99" />
                     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
                     <meta name="description" content="homepage, robotics engineer, software developer, scrum master" />
