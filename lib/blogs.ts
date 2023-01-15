@@ -1,6 +1,7 @@
 import { join } from "path";
 import { Blog } from "../interfaces/Blog";
 import { getDir, getFileNames, getItemInPath, getAllItems } from "./md";
+import {markdownToHtml} from "./md";
 
 const BLOG_DIR = getDir("/content/blogs");
 
@@ -25,9 +26,16 @@ const getBlogBySlug = (slug: string) => {
     return getBlog(fileName);
 }
 
+const getBlogBySlugWithMarkdown = async (slug: string): Promise<Blog> => {
+    const blog = getBlogBySlug(slug);
+    blog.content = await markdownToHtml(blog.content);
+    return blog;
+}
+
 const getBlogs = (): Blog[] => {
     const names = getBlogFileNames();
     return getAllItems(names, getBlog) as Blog[];
 }
 
-export { getBlogs, getBlogFileNames, getBlogsSlugs, getBlogBySlug};
+export { getBlogs, getBlogFileNames, getBlogsSlugs, getBlogBySlug, getBlogBySlugWithMarkdown};
+
