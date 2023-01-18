@@ -10,12 +10,7 @@ const Header = () => {
                     <span className="block text-indigo-600 xl:inline">little space</span>
                 </h1>
                 <p className="mt-3 text-base text-gray-500 sm:mx-auto sm:mt-5 sm:max-w-xl sm:text-lg md:mt-5 md:text-xl lg:mx-0">
-                    My name is Artem and I am Software Developer at CELAD, I worked as Software Developer at Qenvi Robotics.
-                    I worked for Amadeus as C++ Software Developer, for INRIA as Research and Development Engineer.
-                    Before, I worked at the Cergy-Pontoise University as a research and teaching assistant during two years.
-                    I did a co-supervised PhD in Cergy-Pontoise University and Donetsk National Technical University in 2014.
-                    My previous research was focused on human-robot physical interaction and the biologically inspired robot control.
-                    Feel free to check my working experience and blogs about tech topics.
+                My name is Artem and I am Software Developer. Feel free to check my blogs about tech topics. I am choosing a topic and ChatGPT generates a blog post for me, in addition DALL·E 2 generates wonderfull images.
                 </p>
                 <div className="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
                     <div className="rounded-md shadow">
