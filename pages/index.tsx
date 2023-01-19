@@ -8,7 +8,7 @@ import { GetStaticProps } from 'next'
 
 const navigation = [
   { name: 'Blogs', href: '/blogs' },
-  { name: 'Portfolio', href: '/portfolios' },
+  //{ name: 'Portfolio', href: '/portfolios' },
 ]
 
 type Props = {

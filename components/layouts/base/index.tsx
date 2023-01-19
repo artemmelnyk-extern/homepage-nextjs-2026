@@ -6,7 +6,7 @@ import { Footer, Header, Navbar } from "../../common"
 
 const navigation = [
     { name: 'Blogs', href: '/blogs' },
-    { name: 'Portfolio', href: '/portfolios' },
+    //{ name: 'Portfolio', href: '/portfolios' },
 ]
 
 const BaseLayout: FunctionComponent<PropsWithChildren> = ({ children }) => {
