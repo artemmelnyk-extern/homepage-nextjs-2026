@@ -1,20 +1,25 @@
 import { MagnifyingGlassIcon } from "@heroicons/react/24/solid"
 import * as JsSearch from 'js-search'
-import  searchIndex  from "@content/search/index.json"
+import searchIndex from "@content/search/index.json"
 import contentIndexer from "@lib/client/ContentIndexer"
-import { ChangeEvent } from "react"
+import { ChangeEvent, useState } from "react"
+import { SearchContent } from "@interfaces/Markdown"
 
 const ContentSearch = () => {
 
+  const [results, setResult] = useState<SearchContent[]>([])
 
-  const performSearch = (event: ChangeEvent<HTMLInputElement>)  => {
+
+  const performSearch = (event: ChangeEvent<HTMLInputElement>) => {
     const value = event.target.value;
     const results = contentIndexer.search(value);
+    setResult(results);
     console.log(results);
   }
 
   return (
     <>
+      {JSON.stringify(results)}
       <label htmlFor="search" className="sr-only">
         Search
       </label>
@@ -31,29 +36,29 @@ const ContentSearch = () => {
           placeholder="Search for anything"
         />
       </div>
-      { false &&
-      <ul
-        className="w-80 border-solid border rounded-md z-10 bg-white max-h-80 overflow-auto absolute select is-multiple"
-        role="listbox">
-        <li
-          onClick={() => { }}
-          className={`hover:bg-indigo-600 hover:text-white p-3 relative cursor-pointer`}>
-          <div className="font-bold text-sm truncate">Found Blog Title 1</div>
-          <p className="truncate text-sm">Found Blog Desc 1</p>
-          <span
-            className="mt-2 text-xs text-white bg-gray-800 px-2 py-1 rounded-xl">blogs
-          </span>
-        </li>
-        <li
-          onClick={() => { }}
-          className={`hover:bg-indigo-600 hover:text-white p-3 relative cursor-pointer`}>
-          <div className="font-bold text-sm truncate">Found Blog Title 2</div>
-          <p className="truncate text-sm">Found Blog Desc 2</p>
-          <span
-            className="mt-2 text-xs text-white bg-gray-800 px-2 py-1 rounded-xl">portfolios
-          </span>
-        </li>
-      </ul>
+      {false &&
+        <ul
+          className="w-80 border-solid border rounded-md z-10 bg-white max-h-80 overflow-auto absolute select is-multiple"
+          role="listbox">
+          <li
+            onClick={() => { }}
+            className={`hover:bg-indigo-600 hover:text-white p-3 relative cursor-pointer`}>
+            <div className="font-bold text-sm truncate">Found Blog Title 1</div>
+            <p className="truncate text-sm">Found Blog Desc 1</p>
+            <span
+              className="mt-2 text-xs text-white bg-gray-800 px-2 py-1 rounded-xl">blogs
+            </span>
+          </li>
+          <li
+            onClick={() => { }}
+            className={`hover:bg-indigo-600 hover:text-white p-3 relative cursor-pointer`}>
+            <div className="font-bold text-sm truncate">Found Blog Title 2</div>
+            <p className="truncate text-sm">Found Blog Desc 2</p>
+            <span
+              className="mt-2 text-xs text-white bg-gray-800 px-2 py-1 rounded-xl">portfolios
+            </span>
+          </li>
+        </ul>
       }
 
     </>

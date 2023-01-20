@@ -6,3 +6,8 @@ export interface MarkdownItem {
     date : string;
     image : string;
 }
+
+export interface SearchContent extends Partial<MarkdownItem> {
+    category : string;
+}
+
