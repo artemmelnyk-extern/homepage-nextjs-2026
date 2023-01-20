@@ -2,13 +2,24 @@ import { MagnifyingGlassIcon } from "@heroicons/react/24/solid"
 import * as JsSearch from 'js-search'
 import searchIndex from "@content/search/index.json"
 import contentIndexer from "@lib/client/ContentIndexer"
-import { ChangeEvent, useState } from "react"
+import { ChangeEvent, useEffect, useState } from "react"
 import { SearchContent } from "@interfaces/Markdown"
 
 const ContentSearch = () => {
 
   const [results, setResult] = useState<SearchContent[]>([])
 
+  const handleClickOutside = () => { 
+    alert("clicked outside");
+  }
+
+  useEffect(() => {
+    document.addEventListener("click", handleClickOutside);
+
+    return () => {
+      document.removeEventListener("click", handleClickOutside);
+    }
+  }, [])
 
   const performSearch = (event: ChangeEvent<HTMLInputElement>) => {
     const value = event.target.value;
@@ -19,7 +30,6 @@ const ContentSearch = () => {
 
   return (
     <>
-      {JSON.stringify(results)}
       <label htmlFor="search" className="sr-only">
         Search
       </label>
