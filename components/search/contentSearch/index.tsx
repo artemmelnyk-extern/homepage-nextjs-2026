@@ -9,7 +9,8 @@ const ContentSearch = () => {
 
   const performSearch = (event: ChangeEvent<HTMLInputElement>)  => {
     const value = event.target.value;
-    console.log(value);
+    const results = contentIndexer.search(value);
+    console.log(results);
   }
 
   return (
