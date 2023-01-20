@@ -9,17 +9,23 @@ const ContentSearch = () => {
 
   const [results, setResult] = useState<SearchContent[]>([])
 
-  const handleClickOutside = () => { 
+  const handleClickOutside = () => {
     alert("clicked outside");
   }
 
   useEffect(() => {
-    document.addEventListener("click", handleClickOutside);
 
-    return () => {
-      document.removeEventListener("click", handleClickOutside);
-    }
-  }, [])
+    const callback = () => {
+      if (results.length > 0) {
+        handleClickOutside();
+      }
+
+      document.addEventListener("click", callback);
+
+      return () => {
+        document.removeEventListener("click", callback);
+      }
+    }, [results.length])
 
   const performSearch = (event: ChangeEvent<HTMLInputElement>) => {
     const value = event.target.value;
