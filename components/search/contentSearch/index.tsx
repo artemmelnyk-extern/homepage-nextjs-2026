@@ -1,6 +1,16 @@
 import { MagnifyingGlassIcon } from "@heroicons/react/24/solid"
+import * as JsSearch from 'js-search'
+import  searchIndex  from "@content/search/index.json"
 
 const ContentSearch = () => {
+  const buildIndex = () => {
+    const searchEngine = new JsSearch.Search("slug");
+    searchEngine.addIndex("title");
+    searchEngine.addIndex("description");
+    searchEngine.addDocument(searchIndex);
+
+  }
+
 
   return (
     <>
