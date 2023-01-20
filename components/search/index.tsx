@@ -1,1 +1,1 @@
-export {default as ContentSearch} from './contentSearch/ContentSearch';
+export {default as ContentSearch} from './contentSearch';

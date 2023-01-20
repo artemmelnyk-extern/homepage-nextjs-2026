@@ -1,7 +1,4 @@
 import { MagnifyingGlassIcon } from "@heroicons/react/24/solid"
-import searchIndex from "@content/search/index.json";
-import * as JsSearch from "js-search";
-import { useEffect } from "react";
 
 const ContentSearch = () => {
 
