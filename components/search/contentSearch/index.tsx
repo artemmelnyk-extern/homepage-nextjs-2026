@@ -2,12 +2,14 @@ import { MagnifyingGlassIcon } from "@heroicons/react/24/solid"
 import * as JsSearch from 'js-search'
 import  searchIndex  from "@content/search/index.json"
 import contentIndexer from "@lib/client/ContentIndexer"
+import { ChangeEvent } from "react"
 
 const ContentSearch = () => {
 
 
-  const performSearch = ()  => {
-    console.log('performSearch');
+  const performSearch = (event: ChangeEvent<HTMLInputElement>)  => {
+    const value = event.target.value;
+    console.log(value);
   }
 
   return (
