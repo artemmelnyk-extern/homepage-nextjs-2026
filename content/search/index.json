@@ -1,11 +1,5 @@
 [
     {
-        "slug": "markdown-full-example",
-        "title": "Markdown Extensive Example UPDATED",
-        "description": "Learn how to write markdown",
-        "category": "blogs"
-    },
-    {
         "slug": "hot-tech-topics-for-2023-according-to-ChatGPT",
         "title": "Hot tech topics for 2023 according to ChatGPT",
         "description": "Hot tech topics for 2023 according to ChatGPT",
@@ -21,6 +15,12 @@
         "slug": "will-the-robot-dance-in-2023",
         "title": "Will the robot dance in 2023?",
         "description": "Will the robot dance in 2023?",
+        "category": "blogs"
+    },
+    {
+        "slug": "As-software-developer-C++-11-when-I-should-use-keyword-noexcept-in-lambda-functions",
+        "title": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function?",
+        "description": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function according to ChatGPT?",
         "category": "blogs"
     }
 ]
