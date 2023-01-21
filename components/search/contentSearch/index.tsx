@@ -25,10 +25,19 @@ const ContentSearch = () => {
       }
     }
 
+    const escapeKeyCall = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && results.length > 0) {
+        handleClickOutside();
+      }
+    }
+
+
     document.addEventListener("click", callback);
+    document.addEventListener("keydown", escapeKeyCall);
 
     return () => {
       document.removeEventListener("click", callback);
+      document.removeEventListener("keydown", escapeKeyCall);
     }
   }, [results.length])
 
