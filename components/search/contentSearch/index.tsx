@@ -10,9 +10,7 @@ const ContentSearch = () => {
 
   const [results, setResult] = useState<SearchContent[]>([]);
 
-  const [query, setQuery] =()=>{
-
-  }
+  const [query, setQuery] = useState("");
 
   const handleClickOutside = () => {
     setResult([]);
