@@ -1,3 +1,38 @@
 [
-    
+  {
+    "slug": "As-software-developer-C++-11-when-I-should-use-keyword-noexcept-in-lambda-functions",
+    "title": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function?",
+    "description": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function according to ChatGPT?",
+    "category": "blog"
+  },
+  {
+    "slug": "hot-tech-topics-for-2023-according-to-ChatGPT",
+    "title": "Hot tech topics for 2023 according to ChatGPT",
+    "description": "Hot tech topics for 2023 according to ChatGPT",
+    "category": "blog"
+  },
+  {
+    "slug": "how-ChatGPT-can-assist-software-developer-in-his-every-day-activities",
+    "title": "How ChatGPT can assist software developer?",
+    "description": "How ChatGPT can assist software developer in his every day activities?",
+    "category": "blog"
+  },
+  {
+    "slug": "how-to-improve-people-engagement-in-the-work-meeting",
+    "title": "Strategies to improve people's engagement in work meetings according to ChatGPT",
+    "description": "Strategies to improve people's engagement in work meetings according to ChatGPT",
+    "category": "blog"
+  },
+  {
+    "slug": "quantum-computing-for-robotics",
+    "title": "Quantum computing for robotics",
+    "description": "Quantum computing for Robotics. Key advantages.",
+    "category": "blog"
+  },
+  {
+    "slug": "will-the-robot-dance-in-2023",
+    "title": "Will the robot dance in 2023?",
+    "description": "Will the robot dance in 2023 according to ChatGPT?",
+    "category": "blog"
+  }
 ]

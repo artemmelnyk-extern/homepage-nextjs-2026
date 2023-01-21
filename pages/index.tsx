@@ -5,9 +5,7 @@ import { BaseLayout } from '@components/layouts';
 import { getBlogs } from '@lib/blogs';
 import { Blog } from '@interfaces/Blog';
 import { GetStaticProps } from 'next'
-import { getDir } from '@lib/md';
-import { SearchContent } from '@interfaces/Markdown';
-import fs from 'fs';
+import { saveSearchData } from '@lib/md';
 
 const navigation = [
   { name: 'Blogs', href: '/blogs' },
@@ -22,19 +20,19 @@ const Home: NextPage<Props> = ({ blogs }) => {
   return (
     <BaseLayout>
 
-      
+
       <BlogList blogs={blogs} />
       <br></br>
-      { false &&
-      <h2
-        className="text-2xl font-bold tracking-tight text-gray-900">
-        Portfolios
-        <Link legacyBehavior href="/portfolios">
-          <a className='text-sm ml-1 text-indigo-600'>
-            (See All)
-          </a>
-        </Link>
-      </h2>
+      {false &&
+        <h2
+          className="text-2xl font-bold tracking-tight text-gray-900">
+          Portfolios
+          <Link legacyBehavior href="/portfolios">
+            <a className='text-sm ml-1 text-indigo-600'>
+              (See All)
+            </a>
+          </Link>
+        </h2>
       }
     </BaseLayout>
   )
@@ -43,22 +41,7 @@ const Home: NextPage<Props> = ({ blogs }) => {
 export const getStaticProps: GetStaticProps = () => {
   const blogs = getBlogs();
 
-  const searchFile = getDir("/content/search/index.json");
-  const searchItemList: SearchContent[] = [];
-
-  blogs.forEach((blog) => {
-    const searchItem = {
-      slug: blog.slug,
-      title: blog.title,
-      description: blog.description,
-      category: "blog"
-    };
-    
-    searchItemList.push(searchItem);
-    
-  });
-
-  fs.writeFileSync(searchFile, JSON.stringify(searchItemList, null, 2));
+  saveSearchData(blogs);
 
   return {
     props: { blogs }
