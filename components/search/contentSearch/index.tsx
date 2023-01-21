@@ -1,13 +1,14 @@
 import { MagnifyingGlassIcon } from "@heroicons/react/24/solid"
-import * as JsSearch from 'js-search'
-import searchIndex from "@content/search/index.json"
 import contentIndexer from "@lib/client/ContentIndexer"
-import { ChangeEvent, useEffect, useState } from "react"
+import { ChangeEvent, useEffect, useRef, useState } from "react"
 import { SearchContent } from "@interfaces/Markdown"
 
 const ContentSearch = () => {
 
-  const [results, setResult] = useState<SearchContent[]>([])
+
+  const ref = useRef<HTMLInputElement>(null);
+
+  const [results, setResult] = useState<SearchContent[]>([]);
 
   const handleClickOutside = () => {
     alert("clicked outside");
@@ -15,17 +16,18 @@ const ContentSearch = () => {
 
   useEffect(() => {
 
-    const callback = () => {
-      if (results.length > 0) {
+    const callback = (event: MouseEvent) => {
+      if (results.length > 0 && ref.current && !ref.current.contains(event.target as Node)) {
         handleClickOutside();
       }
+    }
 
-      document.addEventListener("click", callback);
+    document.addEventListener("click", callback);
 
-      return () => {
-        document.removeEventListener("click", callback);
-      }
-    }, [results.length])
+    return () => {
+      document.removeEventListener("click", callback);
+    }
+  }, [results.length])
 
   const performSearch = (event: ChangeEvent<HTMLInputElement>) => {
     const value = event.target.value;
@@ -44,6 +46,7 @@ const ContentSearch = () => {
           <MagnifyingGlassIcon className="h-5 w-5 text-gray-400" aria-hidden="true" />
         </div>
         <input
+          ref={ref}
           id="search-input"
           onChange={performSearch}
           autoComplete="off"
