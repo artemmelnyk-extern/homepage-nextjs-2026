@@ -31,7 +31,6 @@ const ContentSearch = () => {
       }
     }
 
-
     document.addEventListener("click", callback);
     document.addEventListener("keydown", escapeKeyCall);
 
