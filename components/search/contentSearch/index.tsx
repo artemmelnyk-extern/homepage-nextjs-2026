@@ -10,8 +10,13 @@ const ContentSearch = () => {
 
   const [results, setResult] = useState<SearchContent[]>([]);
 
+  const [query, setQuery] =()=>{
+
+  }
+
   const handleClickOutside = () => {
-    alert("clicked outside");
+    setResult([]);
+    setQuery("");
   }
 
   useEffect(() => {
@@ -33,7 +38,7 @@ const ContentSearch = () => {
     const value = event.target.value;
     const results = contentIndexer.search(value);
     setResult(results);
-    console.log(results);
+    setQuery(value);
   }
 
   return (
@@ -47,6 +52,7 @@ const ContentSearch = () => {
         </div>
         <input
           ref={ref}
+          value={query}
           id="search-input"
           onChange={performSearch}
           autoComplete="off"
