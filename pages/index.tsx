@@ -6,6 +6,7 @@ import { getBlogs } from '@lib/blogs';
 import { Blog } from '@interfaces/Blog';
 import { GetStaticProps } from 'next'
 import { saveSearchData } from '@lib/md';
+import { getPortfolios } from '@lib/portfolios';
 
 const navigation = [
   { name: 'Blogs', href: '/blogs' },
@@ -19,11 +20,9 @@ type Props = {
 const Home: NextPage<Props> = ({ blogs }) => {
   return (
     <BaseLayout>
-
-
       <BlogList blogs={blogs} />
       <br></br>
-      {false &&
+     
         <h2
           className="text-2xl font-bold tracking-tight text-gray-900">
           Portfolios
@@ -33,13 +32,14 @@ const Home: NextPage<Props> = ({ blogs }) => {
             </a>
           </Link>
         </h2>
-      }
+      
     </BaseLayout>
   )
 }
 
 export const getStaticProps: GetStaticProps = () => {
   const blogs = getBlogs();
+  const portfolios = getPortfolios();
 
   saveSearchData(blogs);
 
