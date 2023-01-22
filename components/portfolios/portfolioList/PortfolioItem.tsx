@@ -1,9 +1,14 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
+import { Portfolio } from '@interfaces/Portfolio';
+import { FunctionComponent } from 'react';
 
-
-export const PortfolioItem = ({portfolio}:any) => {
+type Props = {
+    portfolio: Portfolio;
+  }
+  
+export const PortfolioItem: FunctionComponent<Props> = ({portfolio}) => {
     return (
 
         <div key={portfolio.slug} className="group relative">

@@ -16,7 +16,7 @@ const getPortfolio = (fileName: string): Portfolio => {
 
 const getPortfolios = (): Portfolio[] => {
     const names = getPortfolioFileNames();
-    return getAllItems(names, getPortfolio) as Blog[];
+    return getAllItems(names, getPortfolio) as Portfolio[];
 }
 
 export { getPortfolios };
