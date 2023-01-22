@@ -7,3 +7,7 @@
     margin: auto;
   }
 }
+
+.page-layout {
+  min-height: calc(100vh-232px);
+}

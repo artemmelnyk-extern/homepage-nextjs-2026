@@ -5,7 +5,7 @@ import { Footer, Navbar } from "../../common"
 
 const navigation = [
     { name: 'Blogs', href: '/blogs' },
-   // { name: 'Portfolio', href: '/portfolios' },
+    { name: 'Portfolio', href: '/portfolios' },
 ]
 
 type Props = {
@@ -15,7 +15,7 @@ type Props = {
 const PageLayout: FunctionComponent<PropsWithChildren<Props>> = ({ children, pageTitle }) => {
     return (
         <>
-            <div className="mx-auto max-w-7xl px-4 space-y-8 sm:px-6 lg:px-8">
+            <div className="page-layout mx-auto max-w-7xl px-4 space-y-8 sm:px-6 lg:px-8">
 
                 <Head>
                     <title>{pageTitle}</title>

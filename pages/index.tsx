@@ -12,7 +12,7 @@ import { PortfolioList } from '@components/portfolios';
 
 const navigation = [
   { name: 'Blogs', href: '/blogs' },
-  //{ name: 'Portfolio', href: '/portfolios' },
+  { name: 'Portfolio', href: '/portfolios' },
 ]
 
 type Props = {
