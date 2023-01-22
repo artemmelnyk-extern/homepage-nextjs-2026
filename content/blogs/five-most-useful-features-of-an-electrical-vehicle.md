@@ -4,7 +4,7 @@ description: Five most useful features of an electrical vehicle?
 author: Artem Melnyk
 authorImage: https://melnyk.fr/img/melnyk.jpg
 coverImage: "https://melnyk.fr/media/blog01/DALL%C2%B7E%202023-01-21%2020.46.10%20-%20A%20cartoon%20of%20a%20humanoid%20robot%20is%20driving%20a%20car..png"
-date: "2023-01-16"
+date: "2023-01-20"
 ---
 # Five most useful features of an electrical vehicle?
 
