@@ -1,16 +1,44 @@
 import { PageLayout } from "@components/layouts";
-import { NextPage } from "next";
+import { Portfolio } from "@interfaces/Portfolio";
+import { getPortfolioBySlugWithMarkdown, getPortfoliosSlugs } from "@lib/portfolios";
+import { GetStaticPaths, GetStaticProps, NextPage } from "next";
+import { ParsedUrlQuery } from "querystring";
 
+type Props = {
+    portfolio: Portfolio;
+};
 
-const PortfolioDetail: NextPage = () => {
+const PortfolioDetail: NextPage<Props> = ({portfolio}) => {
     return(
-        <PageLayout pageTitle = "Portfolio Detail">
+        <PageLayout pageTitle = {portfolio.title}>
             <div className="w-2/3 m-auto">
-            Portfolio Detail
+            {portfolio.title}
             </div>
         </PageLayout>
     )
 
+};
+
+interface Params extends ParsedUrlQuery {
+    slug: string;
+}
+
+export const getStaticProps: GetStaticProps<Props, Params> = async (context) => {
+    const { slug } = context.params!;
+    const portfolio = await getPortfolioBySlugWithMarkdown(slug);
+    return {
+        props: { portfolio }
+    };
+};
+
+export const getStaticPaths: GetStaticPaths = () => {
+    const slugs = getPortfoliosSlugs();
+    const paths = slugs.map(slug => ({ params: { slug } }));
+
+    return {
+        paths,
+        fallback: false
+    };
 };
 
 export default PortfolioDetail

@@ -1,4 +1,4 @@
-import { getDir, getFileNames, getItemInPath, getAllItems } from "./md";
+import { getDir, getFileNames, getItemInPath, getAllItems, markdownToHtml } from "./md";
 import { Portfolio } from "../interfaces/Portfolio";
 import { join } from "path";
 
@@ -6,6 +6,10 @@ const PORTFOLIO_DIR = getDir("/content/portfolios");
 
 const getPortfolioFileNames = (): string[] => {
     return getFileNames(PORTFOLIO_DIR);
+}
+
+const getPortfoliosSlugs = () => {
+    return getPortfolioFileNames().map(fileName => fileName.replace(/\.md$/, ""));
 }
 
 const getPortfolio = (fileName: string): Portfolio => {
@@ -19,4 +23,17 @@ const getPortfolios = (): Portfolio[] => {
     return getAllItems(names, getPortfolio) as Portfolio[];
 }
 
-export { getPortfolios };
+const getPortfolioBySlug = (slug: string) => {
+    const fileName = slug + ".md";
+    console.log(fileName);
+    
+    return getPortfolio(fileName);
+}
+
+const getPortfolioBySlugWithMarkdown = async (slug: string): Promise<Portfolio> => {
+    const portfolio = getPortfolioBySlug(slug);
+    portfolio.content = await markdownToHtml(portfolio.content);
+    return portfolio;
+}
+
+export { getPortfolios, getPortfolioBySlugWithMarkdown, getPortfoliosSlugs};
