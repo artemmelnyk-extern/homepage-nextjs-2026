@@ -4,4 +4,12 @@ const getLocalSearchIndex = () => {
     return searchIndex;
 }
 
-export default getLocalSearchIndex;
+const shortify = (text: string, length = 50) => {
+    if (text.length > length) {
+        return text.substring(0, length) + " ...";
+    }
+    return text;
+}
+
+export { shortify, getLocalSearchIndex};
+
