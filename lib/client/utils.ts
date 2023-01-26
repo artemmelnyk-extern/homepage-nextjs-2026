@@ -11,5 +11,5 @@ const shortify = (text: string, length = 70) => {
     return text;
 }
 
-export { shortify, getLocalSearchIndex};
+export {  getLocalSearchIndex, shortify};
 

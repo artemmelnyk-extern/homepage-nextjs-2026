@@ -2,7 +2,7 @@
 
 import { SearchContent } from "@interfaces/Markdown";
 import * as JsSearch from "js-search";
-import getLocalSearchIndex from "./utils";
+import { getLocalSearchIndex } from '@lib/client/utils';
 
 class ContentIndexer {
     private static instance: ContentIndexer;

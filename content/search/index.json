@@ -1,38 +1,44 @@
 [
   {
+    "slug": "As-software-developer-C++-11-when-I-should-use-keyword-const",
+    "title": "As a software developer C++ 11 when should I use the keyword const?",
+    "description": "As a software developer C++ 11 when should I use the keyword const according to ChatGPT?",
+    "category": "blogs"
+  },
+  {
     "slug": "As-software-developer-C++-11-when-I-should-use-keyword-noexcept-in-lambda-functions",
     "title": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function?",
     "description": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function according to ChatGPT?",
-    "category": "blog"
+    "category": "blogs"
+  },
+  {
+    "slug": "five-most-useful-features-of-an-electrical-vehicle",
+    "title": "Five most useful features of an electrical vehicle?",
+    "description": "Five most useful features of an electrical vehicle?",
+    "category": "blogs"
   },
   {
     "slug": "hot-tech-topics-for-2023-according-to-ChatGPT",
     "title": "Hot tech topics for 2023 according to ChatGPT",
     "description": "Hot tech topics for 2023 according to ChatGPT",
-    "category": "blog"
+    "category": "blogs"
   },
   {
-    "slug": "how-ChatGPT-can-assist-software-developer-in-his-every-day-activities",
-    "title": "How ChatGPT can assist software developer?",
-    "description": "How ChatGPT can assist software developer in his every day activities?",
-    "category": "blog"
+    "slug": "research-and-development-engineer-inria",
+    "title": "Research and Development Engineer",
+    "description": "Working as C/C++/C# software engineer",
+    "category": "portfolios"
   },
   {
-    "slug": "how-to-improve-people-engagement-in-the-work-meeting",
-    "title": "Strategies to improve people's engagement in work meetings according to ChatGPT",
-    "description": "Strategies to improve people's engagement in work meetings according to ChatGPT",
-    "category": "blog"
+    "slug": "research-and-development-engineer-qenvi",
+    "title": "Research and Development Engineer",
+    "description": "Working as ROS software engineer",
+    "category": "portfolios"
   },
   {
-    "slug": "quantum-computing-for-robotics",
-    "title": "Quantum computing for robotics",
-    "description": "Quantum computing for Robotics. Key advantages.",
-    "category": "blog"
-  },
-  {
-    "slug": "will-the-robot-dance-in-2023",
-    "title": "Will the robot dance in 2023?",
-    "description": "Will the robot dance in 2023 according to ChatGPT?",
-    "category": "blog"
+    "slug": "software-engineer-amadeus",
+    "title": "Software Engineer",
+    "description": "Working as C++ software engineer",
+    "category": "portfolios"
   }
 ]
