@@ -91,29 +91,25 @@ Both `get()` and `data()` are useful for passing a raw pointer to C-style functi
 Often I use custom data structure to be filled and sent via basic UDP protocol to remote server:
 
 ``` cpp
-        {
-            unsigned char *out_buffer = (unsigned char*) malloc(sizeof(tmpHeartBeat));
-
-            memcpy(out_buffer, (const unsigned char*)&tmpHeartBeat, sizeof(tmpHeartBeat));
-
-            sendto(sockfd, out_buffer, sizeof(tmpHeartBeat), MSG_CONFIRM,
-                (const struct sockaddr *) &servaddr, sizeof(servaddr));
-
-            free(out_buffer);
-        }
+{
+    unsigned char *out_buffer = (unsigned char*) malloc(sizeof(tmpHeartBeat));
+    memcpy(out_buffer, (const unsigned char*)&tmpHeartBeat, sizeof(tmpHeartBeat));
+    sendto(sockfd, out_buffer, sizeof(tmpHeartBeat), MSG_CONFIRM,
+        (const struct sockaddr *) &servaddr, sizeof(servaddr));
+    free(out_buffer);
+}
 
 ```
 Curly braces are used to limit the scope of the variable `out_buffer`, so that it is destroyed after the `sendto()` call. This is necessary because the memory allocated by `malloc()` is not automatically freed when the function returns. The `free()` function is used to free the memory allocated by `malloc()`.
 
 However, applying a modern C++ concept of smart pointers this part could be refactored as:
 ``` cpp
-    // Allocate a buffer using std::make_shared and initialize it with tmpHeartBeat
-    const auto out_buffer = std::make_shared<std::vector<unsigned char>>(
-        reinterpret_cast<const unsigned char*>(&tmpHeartBeat),
-        reinterpret_cast<const unsigned char*>(&tmpHeartBeat) + sizeof(tmpHeartBeat));
-
-    sendto(sockfd, out_buffer->data(), sizeof(tmpHeartBeat), MSG_CONFIRM,
-        (const struct sockaddr *) &servaddr, sizeof(servaddr));
+// Allocate a buffer using std::make_shared and initialize it with tmpHeartBeat
+const auto out_buffer = std::make_shared<std::vector<unsigned char>>(
+    reinterpret_cast<const unsigned char*>(&tmpHeartBeat),
+    reinterpret_cast<const unsigned char*>(&tmpHeartBeat) + sizeof(tmpHeartBeat));
+sendto(sockfd, out_buffer->data(), sizeof(tmpHeartBeat), MSG_CONFIRM,
+    (const struct sockaddr *) &servaddr, sizeof(servaddr));
 
 ```
 I suppose that this code is more readable and easier to understand. Moreover, it is more safe because the memory allocated by `std::make_shared` is automatically freed when the function returns. `const` modifier is used as it helps to prevent accidental modification of variables and promotes code safety. Knowing that data structure is packed (declared with attribute `__attribute__((packed)))` we can use a contigous memory block to allocate a buffer std::make_shared<std::vector<unsigned char>> and initialize it with tmpHeartBeat. 
