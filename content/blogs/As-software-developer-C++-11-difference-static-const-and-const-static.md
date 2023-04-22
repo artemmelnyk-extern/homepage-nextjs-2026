@@ -3,7 +3,7 @@ title: For C++ 11 what is the difference between static const and const static?
 description: As a software developer C++ 11 when should I use static const and const static according to ChatGPT?
 author: Artem Melnyk
 authorImage: https://melnyk.fr/img/melnyk.jpg
-coverImage: "https://melnyk.fr/media/blog01/DALL·E%202023-02-17%2023.01.43%20-%20depict%20a%20cyberpank%20developer%20working%20on%20a%20computer%2C%20with%20a%20C%2B%2B%20code%20editor%20open%20on%20the%20screen.png"
+coverImage: "https://melnyk.fr/media/blog01/DALL·E%202023-04-22%2013.16.01%20-%20A%20cartoon%20of%20a%20humanoid%20robots%20which%20is%20taping%20a%20text%20on%20the%20keyboard.png"
 date: "2023-03-15"
 ---
 # As software developer C++11 I would like to understand what is the difference between static const std::string TAG = "tag "; and const static std::string TAG = "tag "; inside of the function
