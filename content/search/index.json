@@ -1,5 +1,23 @@
 [
   {
+    "slug": "Collaborating with ChatGPT to Generate PlantUML Diagrams",
+    "title": "Collaborating with ChatGPT to Generate PlantUML Diagrams",
+    "description": "ChatGPT can be used to collaborate and automate the process of generating PlantUML diagrams, streamlining the software development workflow.",
+    "category": "blogs"
+  },
+  {
+    "slug": "As-software-developer-C++-11-difference-static-const-and-const-static",
+    "title": "For C++ 11 what is the difference between static const and const static?",
+    "description": "As a software developer C++ 11 when should I use static const and const static according to ChatGPT?",
+    "category": "blogs"
+  },
+  {
+    "slug": "usage-of-make_shared-in-modern-C++",
+    "title": "Usage of std::make_shared in modern C++",
+    "description": "Usage of std::make_shared in modern C++",
+    "category": "blogs"
+  },
+  {
     "slug": "how-to-run-user-program-when-the-raspberry-pi-boots.",
     "title": "How to run user program when the Raspberry Pi boots according to ChatGPT",
     "description": "How to run user program when the Raspberry Pi boots according to ChatGPT",
