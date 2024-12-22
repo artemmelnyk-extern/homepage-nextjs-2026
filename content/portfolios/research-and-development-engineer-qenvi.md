@@ -3,8 +3,8 @@ title: Research and Development Engineer
 description: Working as ROS software engineer
 employee: Qenvi
 employmentTime: 20
-employeeImage: https://melnyk.fr/media/portfolio01/DALL·E%202023-01-24%2021.07.05%20-%20A%20hand-drawn%20sketch%20of%20a%20human%20walking%20along%20with%20mobile%20robot%20in%20the%20warehouse.png
-coverImage: https://melnyk.fr/media/portfolio01/DALL·E%202023-01-24%2021.07.05%20-%20A%20hand-drawn%20sketch%20of%20a%20human%20walking%20along%20with%20mobile%20robot%20in%20the%20warehouse.png
+employeeImage: https://melnyk.ovh/img/mobilerobotdev2.wepb
+coverImage: https://melnyk.ovh/img/mobilerobotdev2.wepb
 date: "2019-12-01"
 highlights: [
   "C/C++ Programming",

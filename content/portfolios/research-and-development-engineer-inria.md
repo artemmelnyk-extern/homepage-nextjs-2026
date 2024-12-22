@@ -3,8 +3,8 @@ title: Research and Development Engineer
 description: Working as C/C++/C# software engineer
 employee: INRIA
 employmentTime: 20
-employeeImage: https://melnyk.ovh/img/DALL%C2%B7E%202024-12-13%2008.38.32%20-%20A%20hand-drawn%20sketch%20of%20a%20human%20in%20a%20virtual%20reality%20headset%20walking%20on%20the%20treadmill..png
-coverImage: https://melnyk.ovh/img/DALL%C2%B7E%202024-12-13%2008.38.32%20-%20A%20hand-drawn%20sketch%20of%20a%20human%20in%20a%20virtual%20reality%20headset%20walking%20on%20the%20treadmill..png
+employeeImage: https://melnyk.ovh/img/treadmilldev2.wepb
+coverImage: https://melnyk.ovh/img/treadmilldev2.wepb
 date: "2016-06-01"
 highlights: [
   "C/C++/C# Programming",
