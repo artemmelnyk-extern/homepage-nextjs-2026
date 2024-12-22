@@ -3,8 +3,8 @@ title: Software Engineer
 description: Working as C++ software engineer
 employee: CELAD
 employmentTime: 20
-employeeImage: https://melnyk.ovh/img/automotivdev2.wepb
-coverImage: https://melnyk.ovh/img/automotivdev2.wepb
+employeeImage: https://melnyk.ovh/img/automotivdev2.jpg
+coverImage: https://melnyk.ovh/img/automotivdev2.jpg
 date: "2021-11-01"
 highlights: [
   "C++ Programming",

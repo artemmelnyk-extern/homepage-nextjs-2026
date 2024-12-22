@@ -3,8 +3,8 @@ title: Software Engineer
 description: Working as C++ software engineer
 employee: AMADEUS S.A.S.
 employmentTime: 20
-employeeImage: https://melnyk.ovh/img/hoteldev2.wepb
-coverImage: https://melnyk.ovh/img/hoteldev2.wepb
+employeeImage: https://melnyk.ovh/img/hoteldev2.jpg
+coverImage: https://melnyk.ovh/img/hoteldev2.jpg
 date: "2018-12-01"
 highlights: [
   "C++ Programming",

@@ -1,74 +1,14 @@
 [
   {
-    "slug": "Collaborating with ChatGPT to Generate PlantUML Diagrams",
-    "title": "Collaborating with ChatGPT to Generate PlantUML Diagrams",
-    "description": "ChatGPT can be used to collaborate and automate the process of generating PlantUML diagrams, streamlining the software development workflow.",
+    "slug": "2024-The-Future-of-Automotive-Software-Development",
+    "title": "The Future of Automotive Software Development",
+    "description": "The automotive industry is undergoing a profound transformation, driven by the rapid adoption of electric vehicles (EVs) and the integration of advanced software systems.",
     "category": "blogs"
   },
   {
-    "slug": "As-software-developer-C++-11-difference-static-const-and-const-static",
-    "title": "For C++ 11 what is the difference between static const and const static?",
-    "description": "As a software developer C++ 11 when should I use static const and const static according to ChatGPT?",
-    "category": "blogs"
-  },
-  {
-    "slug": "usage-of-make_shared-in-modern-C++",
-    "title": "Usage of std::make_shared in modern C++",
-    "description": "Usage of std::make_shared in modern C++",
-    "category": "blogs"
-  },
-  {
-    "slug": "how-to-run-user-program-when-the-raspberry-pi-boots.",
-    "title": "How to run user program when the Raspberry Pi boots according to ChatGPT",
-    "description": "How to run user program when the Raspberry Pi boots according to ChatGPT",
-    "category": "blogs"
-  },
-  {
-    "slug": "As-software-developer-C++-11-when-I-should-use-keyword-const",
-    "title": "As a software developer C++ 11 when should I use the keyword const?",
-    "description": "As a software developer C++ 11 when should I use the keyword const according to ChatGPT?",
-    "category": "blogs"
-  },
-  {
-    "slug": "five-most-useful-features-of-an-electrical-vehicle",
-    "title": "Five most useful features of an electrical vehicle?",
-    "description": "Five most useful features of an electrical vehicle?",
-    "category": "blogs"
-  },
-  {
-    "slug": "how-to-improve-people-engagement-in-the-work-meeting",
-    "title": "Strategies to improve people's engagement in work meetings according to ChatGPT",
-    "description": "Strategies to improve people's engagement in work meetings according to ChatGPT",
-    "category": "blogs"
-  },
-  {
-    "slug": "how-ChatGPT-can-assist-software-developer-in-his-every-day-activities",
-    "title": "How ChatGPT can assist software developer?",
-    "description": "How ChatGPT can assist software developer in his every day activities?",
-    "category": "blogs"
-  },
-  {
-    "slug": "As-software-developer-C++-11-when-I-should-use-keyword-noexcept-in-lambda-functions",
-    "title": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function?",
-    "description": "As a software developer C++ 11 when should I use the keyword noexcept in lambda function according to ChatGPT?",
-    "category": "blogs"
-  },
-  {
-    "slug": "will-the-robot-dance-in-2023",
-    "title": "Will the robot dance in 2023?",
-    "description": "Will the robot dance in 2023 according to ChatGPT?",
-    "category": "blogs"
-  },
-  {
-    "slug": "hot-tech-topics-for-2023-according-to-ChatGPT",
-    "title": "Hot tech topics for 2023 according to ChatGPT",
-    "description": "Hot tech topics for 2023 according to ChatGPT",
-    "category": "blogs"
-  },
-  {
-    "slug": "quantum-computing-for-robotics",
-    "title": "Quantum computing for robotics",
-    "description": "Quantum computing for Robotics. Key advantages.",
+    "slug": "2024-Transforming-Healthcare-with-AI",
+    "title": "Transforming Healthcare with AI",
+    "description": "Healthcare is on the cusp of a technological revolution, with artificial intelligence (AI) at its forefront.",
     "category": "blogs"
   },
   {
