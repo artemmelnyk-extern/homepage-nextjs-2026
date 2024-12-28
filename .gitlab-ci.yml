@@ -14,7 +14,10 @@ build:
   script:
     - npm install
     - npm run build
-    - npm run export # Export static files to the `out` directory
+    - ls
+    - ls out/
+    #- npm run export # Export static files to the `out` directory
+    - echo "$CI_COMMIT_SHA" > out/sha.ver # Create sha.ver file with the current commit SHA
   artifacts:
     paths:
       - out/ # Include the `out` directory in artifacts
