@@ -21,7 +21,7 @@ const Home: NextPage<Props> = ({ blogs, portfolios }) => {
       <h2 
         className="text-2xl font-bold tracking-tight text-gray-900">
           Newest Blogs
-          <Link href="/blogs">
+          <Link legacyBehavior href="/blogs">
             <a className='text-sm ml-1 text-indigo-600'>
               (See All)
             </a>
