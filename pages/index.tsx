@@ -8,19 +8,25 @@ import { Blog } from '@interfaces/Blog';
 import { saveSearchData } from '@lib/md';
 import { getPortfolios } from '@lib/portfolios';
 import { Portfolio } from '@interfaces/Portfolio';
+import AnimatedLines from "@components/AnimatedLines";
+
 
 type Props = {
   blogs: Blog[];
   portfolios: Portfolio[];
 }
 
+
+
 const Home: NextPage<Props> = ({ blogs, portfolios }) => {
   return (
     <BaseLayout>
+      {/* Animated Background */}
+
       {/* Centered CV Button */}
-      <div className="flex justify-center items-center my-10">
+      <div className="flex justify-center items-center my-10 relative">
         <a 
-          href="/CV_Artem_MELNYK_2025_Ampere_EN.pdf" // Make sure to place your CV in the public folder as 'cv.pdf'
+          href="/CV_Artem_MELNYK_2025_Ampere_EN.pdf" 
           download
           className="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition-all">
           Download my CV
