@@ -9,12 +9,13 @@ const Header = () => {
                     <span className="block text-indigo-600 xl:inline">little space</span>
                 </h1>
                 <p className="mt-3 text-base text-gray-500 sm:mx-auto sm:mt-5 sm:max-w-xl sm:text-lg md:mt-5 md:text-xl lg:mx-0">
-                    My name is <strong>Artem Melnyk</strong>, and I am an experienced <strong>Software Developer</strong>
-                    <a href="https://www.celad.com/" className="text-indigo-600 hover:underline" target="_blank">CELAD</a>,
-                    <strong>IT Director at </strong> <a href="https://www.itma.tech/" className="text-indigo-600 hover:underline" target="_blank">ITMA</a>, 
+                    My name is <strong>Artem Melnyk</strong>, and I am an experienced <strong> Embedded Software Developer at </strong>
+                    <a href="https://www.celad.com/" className="text-indigo-600 hover:underline" target="_blank" rel="noopener noreferrer">CELAD</a>,
+                    <strong>IT Director at </strong>
+                    <a href="https://www.itma.tech/" className="text-indigo-600 hover:underline" target="_blank" rel="noopener noreferrer">ITMA</a>, 
                     and a former researcher specializing in robotics, embedded systems, and AI-driven industrial automation.<br /><br />
 
-                   I have expertise in modern and secure C++, Python, and Android development, with a strong background in 
+                   I have expertise in modern and secure C++, Python, and Android development, with a strong background in robotics software with
                    <strong> ROS/ROS2, Unity, DevOps, automotive software, and communication systems</strong>.<br /><br />
 
                     On my blog, I share insights on <strong>AI, robotics, industrial automation, and software development</strong>, 

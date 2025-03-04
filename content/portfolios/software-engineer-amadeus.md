@@ -1,6 +1,6 @@
 ---
-title: Software Engineer
-description: Working as C++ software engineer
+title: Backends Software Engineer
+description: Working as Backends C++ software engineer
 employee: AMADEUS S.A.S.
 employmentTime: 20
 employeeImage: https://melnyk.ovh/img/hoteldev2.jpg

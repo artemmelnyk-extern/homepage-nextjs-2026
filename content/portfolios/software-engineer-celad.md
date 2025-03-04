@@ -1,6 +1,6 @@
 ---
-title: Software Engineer
-description: Working as C++ software engineer
+title: Embedded Software Engineer
+description: Working as Embedded C++/Java software engineer
 employee: CELAD
 employmentTime: 20
 employeeImage: https://melnyk.ovh/img/automotivdev2.jpg
