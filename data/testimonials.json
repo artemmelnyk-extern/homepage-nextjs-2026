@@ -15,6 +15,22 @@
       "relationship": "Hachem worked with Artem on the same team",
       "image": "/avatars/Hachem-Boubaker.jpeg",
       "text": "I had the pleasure of working with Artem at Celad. He was able to implement the CI/CD pipeline for the project from scratch in a very short time. Artem is a knowledgeable, driven, and enthusiastic developer. An innovative perfectionist, always ready to put all his energy and stamina into getting the job done. His contributions were really valuable to the project."
+    },
+    {
+      "name": "BARTAAI Ilyass",
+      "position": "Sustaincore Founder & Executive Director",
+      "date": "July 12, 2021",
+      "relationship": "BARTAAI reported directly to Artem",
+      "image": "/avatars/Ilyass-Bartaai.jpeg",
+      "text": "Mr. MELNYK has always been a mentor, guiding me through my final-year project and supporting me with most of my academic inquiries. He has a 'trimtab' mindset, always there to provide an idea, implement it, and guide you toward execution. Personally, I thank you, and I am convinced that people like you are needed for the greatest challenges at the international level."
+    },
+    {
+      "name": "Coulbois Alain",
+      "position": "Electronics / Electrotechnics Engineer",
+      "date": "March 19, 2021",
+      "relationship": "Coulbois worked with Artem on the same team",
+      "image": "/avatars/Alain-Coulbois.jpeg",
+      "text": "I had the privilege of working with Artem at INRIA, and when I say this, it is not only about his great kindness. I discovered someone who is scientifically curious, as robotics covers many fields, but also someone who listens carefully. I had the feeling of exchanging ideas and having very stimulating scientific and technical conversations. He has excellent skills and knowledge in programming, microcontrollers, and electrotechnical engineering, not to mention his great creativity when it comes to robotics. During the projects we worked on together, I had the chance to both support him and be supported by him. I often think back to those moments with nostalgia because working with Artem in a team makes you feel supported. I recommend him without hesitation as he has my full trust."
     }
   ]
 }
