@@ -1,0 +1,20 @@
+{
+  "testimonials": [
+    {
+      "name": "Karim ARIFA",
+      "position": "Senior Release Train Engineer | Scrum Master | Release Manager | Agile & SAFe Expert",
+      "date": "October 2, 2024",
+      "relationship": "Karim managed Artem directly",
+      "image": "/avatars/Karim-Arifa.jpeg",
+      "text": "Artem was one of my Scrum Masters, and he is an excellent team player and a very good Scrum Master. He also helped his teammates a lot, and his strong technical background allowed him to assist his colleagues effectively. He is very supportive. On a personal level, Artem is a very nice guy and a great team player, and it was a real pleasure to work with him. I strongly recommend Artem for a Scrum Master position or a technical role."
+    },
+    {
+      "name": "Hachem Boubaker",
+      "position": "Senior Software Engineer | Android Automotive | Java | C++ | AOSP",
+      "date": "March 1, 2022",
+      "relationship": "Hachem worked with Artem on the same team",
+      "image": "/avatars/Hachem-Boubaker.jpeg",
+      "text": "I had the pleasure of working with Artem at Celad. He was able to implement the CI/CD pipeline for the project from scratch in a very short time. Artem is a knowledgeable, driven, and enthusiastic developer. An innovative perfectionist, always ready to put all his energy and stamina into getting the job done. His contributions were really valuable to the project."
+    }
+  ]
+}

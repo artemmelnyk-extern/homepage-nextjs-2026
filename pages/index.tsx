@@ -9,6 +9,8 @@ import { saveSearchData } from '@lib/md';
 import { getPortfolios } from '@lib/portfolios';
 import { Portfolio } from '@interfaces/Portfolio';
 import AnimatedLines from "@components/AnimatedLines";
+import Testimonials from "@components/Testimonials";
+
 
 
 type Props = {
@@ -53,6 +55,14 @@ const Home: NextPage<Props> = ({ blogs, portfolios }) => {
         </Link>
       </h2>
       <PortfolioList portfolios={portfolios} />
+
+      <div className="min-h-screen bg-white">
+      <div className="container mx-auto p-8" >
+      <div className="testimonial-card">
+        <Testimonials />
+      </div>
+    </div>   </div>
+
     </BaseLayout>
   )
 }
