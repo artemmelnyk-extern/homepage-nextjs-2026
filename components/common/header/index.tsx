@@ -17,11 +17,6 @@ const Header = () => {
 
                    I have expertise in modern and secure C++, Python, and Android development, with a strong background in robotics software with
                    <strong> ROS/ROS2, Unity, DevOps, automotive software, and communication systems</strong>.<br /><br />
-
-                    On my blog, I share insights on <strong>AI, robotics, industrial automation, and software development</strong>, 
-                    everaging <strong>ChatGPT for structured content creation</strong>.<br /><br />
-
-                    Feel free to explore my posts, research, and projects!
                 </p>
 
                 {false &&

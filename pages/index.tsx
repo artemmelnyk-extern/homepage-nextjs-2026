@@ -25,16 +25,6 @@ const Home: NextPage<Props> = ({ blogs, portfolios }) => {
     <BaseLayout>
       {/* Animated Background */}
 
-      {/* Centered CV Button */}
-      <div className="flex justify-center items-center my-10 relative">
-        <a 
-          href="/CV_Artem_MELNYK_2025_Ampere_EN.pdf" 
-          download
-          className="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition-all">
-          Download my CV
-        </a>
-      </div>
-
       <h2 className="text-2xl font-bold tracking-tight text-gray-900">
         Newest Blogs
         <Link legacyBehavior href="/blogs">
@@ -44,7 +34,7 @@ const Home: NextPage<Props> = ({ blogs, portfolios }) => {
         </Link>
       </h2>
       <BlogList blogs={blogs} />
-      
+
       <br />
       <h2 className="text-2xl font-bold tracking-tight text-gray-900">
         Portfolios
@@ -57,11 +47,11 @@ const Home: NextPage<Props> = ({ blogs, portfolios }) => {
       <PortfolioList portfolios={portfolios} />
 
       <div className="min-h-screen bg-white">
-      <div className="container mx-auto p-8" >
-      <div className="testimonial-card">
-        <Testimonials />
-      </div>
-    </div>   </div>
+        <div className="container mx-auto p-8" >
+          <div className="testimonial-card">
+            <Testimonials />
+          </div>
+        </div>   </div>
 
     </BaseLayout>
   )
@@ -77,10 +67,10 @@ export const getStaticProps: GetStaticProps = () => {
   }
 
   saveSearchData(content);
-  
+
   return {
     props: {
-      blogs: blogs.slice(0, 4), 
+      blogs: blogs.slice(0, 4),
       portfolios: portfolios.slice(0, 4)
     }
   }

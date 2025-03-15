@@ -58,7 +58,10 @@ function Copyright() {
             <Link color="inherit" href="/">
                 Melnyk Artem
             </Link>{' '}
-            {new Date().getFullYear()}
+            {new Date().getFullYear() } 
+            <Link href="/legal/rgpd" className="text-gray-400 hover:text-gray-500 font-semibold">
+                    | Privacy Policy (RGPD)
+                </Link> , All rights reserved.
         </>
     );
 }
@@ -86,7 +89,8 @@ const Footer = () => {
                         </a>
                     ))}
                 </div>
-                <p className="mt-8 text-center text-base text-gray-400"><Copyright />, All rights reserved.</p>
+
+                <p className="mt-8 text-center text-base text-gray-400"><Copyright /></p>
             </div>
         </footer>
     )
