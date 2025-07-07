@@ -11,12 +11,8 @@ const nextConfig = {
 
 module.exports = nextConfig
 
-
 module.exports = {
-  output: 'export', // Enables static HTML export
-  images: {
-    unoptimized: true, // Disable image optimization for static export
-  },
+  images: { unoptimized: true },
 };
 
 /*

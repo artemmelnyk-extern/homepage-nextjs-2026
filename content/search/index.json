@@ -1,5 +1,11 @@
 [
   {
+    "slug": "2025-06-Effortless-Sensor-Telemetry-from-Edge-Devices",
+    "title": "A modern C++17 utility that collect PC sensors data and upload as a file via HTTP POST",
+    "description": "Runs a shell command to collect sensor or system output",
+    "category": "blogs"
+  },
+  {
     "slug": "2024-The-Future-of-Automotive-Software-Development",
     "title": "The Future of Automotive Software Development",
     "description": "The automotive industry is undergoing a profound transformation, driven by the rapid adoption of electric vehicles (EVs) and the integration of advanced software systems.",
