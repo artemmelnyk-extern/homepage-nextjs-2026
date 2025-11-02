@@ -6,10 +6,14 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline';
 import { Fragment } from 'react';
 import { navigation } from './navigation';
 import { ContentSearch } from '@components/search';
+import { useAuth0 } from '@auth0/auth0-react';
+import { LoginButton, LogoutButton, UserProfile } from '@components/auth';
 
 
 
 const Navbar = () => {
+  const { isAuthenticated, isLoading } = useAuth0();
+
   return (
     <Popover>
       <div className="relative px-4 pt-6 sm:px-6 lg:px-8">
@@ -33,8 +37,20 @@ const Navbar = () => {
               </Link>
             ))}
           </div>
-          <div className="hidden md:block">
+          <div className="hidden md:flex md:items-center md:space-x-4">
             <ContentSearch />
+            {!isLoading && (
+              <>
+                {isAuthenticated ? (
+                  <div className="flex items-center space-x-4">
+                    <UserProfile />
+                    <LogoutButton />
+                  </div>
+                ) : (
+                  <LoginButton />
+                )}
+              </>
+            )}
           </div>
         </nav>
       </div>
@@ -81,15 +97,21 @@ const Navbar = () => {
                 </Link>
               ))}
             </div>
-            <div className="px-4">
-            <ContentSearch />
+            <div className="px-4 mb-4">
+              <ContentSearch />
             </div>
-            <a
-              href="#"
-              className="block w-full bg-gray-50 px-5 py-3 text-center font-medium text-indigo-600 hover:bg-gray-100"
-            >
-              Log in
-            </a>
+            {!isLoading && (
+              <div className="w-full bg-gray-50 px-5 py-3">
+                {isAuthenticated ? (
+                  <div className="space-y-3">
+                    <UserProfile />
+                    <LogoutButton />
+                  </div>
+                ) : (
+                  <LoginButton />
+                )}
+              </div>
+            )}
           </div>
         </Popover.Panel>
       </Transition>
