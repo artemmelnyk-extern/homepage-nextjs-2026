@@ -1,6 +1,7 @@
 import { FunctionComponent, useState, useEffect } from 'react';
 import { FiFileText, FiTrash2, FiEdit, FiEye } from 'react-icons/fi';
 import Link from 'next/link';
+import type { IconType } from 'react-icons';
 
 interface ContentItem {
   slug: string;
@@ -28,7 +29,7 @@ const ContentList: FunctionComponent<ContentListProps> = ({ type, items, onDelet
     }
 
     try {
-      const response = await fetch('/api/delete-content', {
+      const response = await fetch('http://localhost:3001/api/delete-content', {
         method: 'DELETE',
         headers: {
           'Content-Type': 'application/json',
@@ -50,7 +51,7 @@ const ContentList: FunctionComponent<ContentListProps> = ({ type, items, onDelet
   if (localItems.length === 0) {
     return (
       <div className="bg-white p-6 rounded-lg shadow text-center">
-        <FiFileText className="mx-auto text-gray-400 text-4xl mb-2" />
+        {FiFileText({ className: 'mx-auto text-gray-400 text-4xl mb-2' })}
         <p className="text-gray-500">
           No {type === 'blog' ? 'blogs' : 'portfolio items'} yet.
         </p>
@@ -78,7 +79,7 @@ const ContentList: FunctionComponent<ContentListProps> = ({ type, items, onDelet
             <div className="flex items-start justify-between">
               <div className="flex-1 min-w-0">
                 <div className="flex items-center space-x-2">
-                  <FiFileText className="text-indigo-600 flex-shrink-0" />
+                  {FiFileText({ className: 'text-indigo-600 flex-shrink-0' })}
                   <h4 className="text-sm font-medium text-gray-900 truncate">
                     {item.title}
                   </h4>
@@ -101,14 +102,14 @@ const ContentList: FunctionComponent<ContentListProps> = ({ type, items, onDelet
                   className="p-2 text-gray-400 hover:text-indigo-600 transition-colors"
                   title="View"
                 >
-                  <FiEye />
+                  {FiEye({})}
                 </Link>
                 <button
                   onClick={() => handleDelete(item.slug)}
                   className="p-2 text-gray-400 hover:text-red-600 transition-colors"
                   title="Delete"
                 >
-                  <FiTrash2 />
+                  {FiTrash2({})}
                 </button>
               </div>
             </div>

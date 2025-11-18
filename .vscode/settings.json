@@ -1,0 +1,6 @@
+{
+  "wordcloud.ease": 0.05,
+  "wordcloud.driftEnabled": false,
+  "wordcloud.driftStrength": 0.5,
+  "wordcloud.shuffleInterval": 7
+}

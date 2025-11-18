@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2025-11-18-Secure_fullstack_llm_platform",
+    "title": "Building a Secure Full-Stack LLM Platform on iarium.com",
+    "description": "Full installation guide for a hardened LLM platform using Ollama, OpenWebUI, Caddy, UFW, and Fail2Ban.",
+    "category": "blogs"
+  },
+  {
+    "slug": "2025-11-03-installation_guide_rpi_cm4_tunel",
+    "title": "Raspberry Pi SSH Access via VPS",
+    "description": " Raspberry Pi SSH Access via VPS - Installation Guide",
+    "category": "blogs"
+  },
+  {
     "slug": "2025-06-Effortless-Sensor-Telemetry-from-Edge-Devices",
     "title": "A modern C++17 utility that collect PC sensors data and upload as a file via HTTP POST",
     "description": "Runs a shell command to collect sensor or system output",

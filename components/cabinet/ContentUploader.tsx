@@ -1,5 +1,6 @@
 import { FunctionComponent, useState, ChangeEvent } from 'react';
 import { FiUpload, FiFile, FiCheck, FiX } from 'react-icons/fi';
+import type { IconType } from 'react-icons';
 
 interface UploadResult {
   success: boolean;
@@ -37,7 +38,7 @@ const ContentUploader: FunctionComponent<ContentUploaderProps> = ({ type }) => {
       formData.append('file', file);
       formData.append('type', type);
 
-      const response = await fetch('/api/upload-content', {
+      const response = await fetch('http://localhost:3001/api/upload-content', {
         method: 'POST',
         body: formData,
       });
@@ -81,7 +82,7 @@ const ContentUploader: FunctionComponent<ContentUploaderProps> = ({ type }) => {
           </label>
           <div className="flex items-center space-x-4">
             <label className="flex-1 flex items-center justify-center px-4 py-3 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:border-indigo-500 transition-colors">
-              <FiUpload className="mr-2" />
+              {FiUpload({ className: 'mr-2' })}
               <span className="text-sm text-gray-600">
                 {file ? file.name : 'Choose file...'}
               </span>
@@ -98,7 +99,7 @@ const ContentUploader: FunctionComponent<ContentUploaderProps> = ({ type }) => {
         {/* File Preview */}
         {file && (
           <div className="flex items-center space-x-2 text-sm text-gray-600 bg-gray-50 p-3 rounded">
-            <FiFile className="text-indigo-600" />
+            {FiFile({ className: 'text-indigo-600' })}
             <span className="flex-1">{file.name}</span>
             <span className="text-xs text-gray-500">
               {(file.size / 1024).toFixed(2)} KB
@@ -128,11 +129,10 @@ const ContentUploader: FunctionComponent<ContentUploaderProps> = ({ type }) => {
                 : 'bg-red-50 text-red-800'
             }`}
           >
-            {result.success ? (
-              <FiCheck className="text-green-600" />
-            ) : (
-              <FiX className="text-red-600" />
-            )}
+            {result.success
+              ? FiCheck({ className: 'text-green-600' })
+              : FiX({ className: 'text-red-600' })
+            }
             <span className="text-sm">{result.message}</span>
           </div>
         )}
