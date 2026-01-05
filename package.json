@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build && git rev-parse HEAD > out/sha.ver",
     "start": "next start",
-    "lint": "next lint",
-    "upload-server": "node scripts/upload-server.js"
+    "lint": "next lint"
   },
   "dependencies": {
     "@headlessui/react": "^1.7.7",

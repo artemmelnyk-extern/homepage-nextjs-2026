@@ -1,1 +1,0 @@
-ffmpeg -i 2024-12-22-The-Future-of-Automotive-Software-Development.webp -q:v 2 2024-12-22-The-Future-of-Automotive-Software-Development.jpg
