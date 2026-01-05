@@ -10,7 +10,6 @@
     "upload-server": "node scripts/upload-server.js"
   },
   "dependencies": {
-    "@auth0/auth0-react": "^2.8.0",
     "@headlessui/react": "^1.7.7",
     "@heroicons/react": "^2.0.13",
     "@next/font": "13.1.1",
