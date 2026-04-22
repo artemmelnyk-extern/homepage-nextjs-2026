@@ -13,9 +13,28 @@ type Props = {
 };
 
 const BlogDetail: NextPage<Props> = ({ blog }) => {
+    const jsonLd = {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: blog.title,
+        description: blog.description,
+        image: blog.coverImage,
+        author: { '@type': 'Person', name: blog.authorName },
+        datePublished: blog.date,
+        url: `https://melnyk.ovh/blogs/${blog.slug}`,
+    };
     return (
         <>
-            <PageLayout pageTitle={blog.title}>
+            <PageLayout
+                pageTitle={blog.title}
+                description={blog.description}
+                ogImage={blog.coverImage}
+                canonicalUrl={`/blogs/${blog.slug}`}
+            >
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+                />
                 <div className="w-2/3 m-auto">
                     {/* Blog Header Starts */}
                     <BlogHeader blog={blog} />

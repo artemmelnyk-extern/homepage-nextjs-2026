@@ -62,7 +62,7 @@ const BlogHeader: FunctionComponent<Props> = ({ blog }) => {
                     priority
                     layout="fill"
                     objectFit="cover"
-                    src={blog.coverImage} alt="" />
+                    src={blog.coverImage} alt={blog.title} />
             </div>
         </div>
 

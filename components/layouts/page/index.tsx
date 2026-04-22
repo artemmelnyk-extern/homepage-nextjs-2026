@@ -8,11 +8,19 @@ const navigation = [
     { name: 'Portfolio', href: '/portfolios' },
 ]
 
+const SITE_URL = 'https://melnyk.ovh';
+
 type Props = {
     pageTitle: string;
+    description?: string;
+    ogImage?: string;
+    canonicalUrl?: string;
 }
 
-const PageLayout: FunctionComponent<PropsWithChildren<Props>> = ({ children, pageTitle }) => {
+const PageLayout: FunctionComponent<PropsWithChildren<Props>> = ({ children, pageTitle, description, ogImage, canonicalUrl }) => {
+    const metaDescription = description ?? 'Personal blog of Artem Melnyk — embedded software, robotics, AI, and DevOps.';
+    const metaImage = ogImage ?? `${SITE_URL}/avatars/Artem-Melnyk.jpeg`;
+    const metaUrl = canonicalUrl ? `${SITE_URL}${canonicalUrl}` : SITE_URL;
     return (
         <>
             <div className="page-layout mx-auto max-w-7xl px-4 space-y-8 sm:px-6 lg:px-8">
@@ -21,10 +29,23 @@ const PageLayout: FunctionComponent<PropsWithChildren<Props>> = ({ children, pag
                     <title>{pageTitle}</title>
                     <meta name="ahrefs-site-verification" content="808332d621d8fe8f1e39d63122f45375572d8eca3c016934a4dd5376a32d0e99" />
                     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-                    <meta name="description" content="homepage, robotics engineer, software developer, scrum master" />
+                    <meta name="description" content={metaDescription} />
                     <meta name="keywords" content="melnyk, artem, scrum master, team lead, robotics engineer, software developer, bio-inspired control, physical human-robot interaction, humanoid robot control, measurement, control, scientific instrumentation." />
-                    <meta name="author" content="robotics engineer, scrum master, software developer" />
+                    <meta name="author" content="Artem Melnyk" />
+                    <link rel="canonical" href={metaUrl} />
                     <link rel="icon" href="/favicon.ico" />
+                    {/* Open Graph */}
+                    <meta property="og:type" content="article" />
+                    <meta property="og:site_name" content="Artem Melnyk" />
+                    <meta property="og:title" content={pageTitle} />
+                    <meta property="og:description" content={metaDescription} />
+                    <meta property="og:image" content={metaImage} />
+                    <meta property="og:url" content={metaUrl} />
+                    {/* Twitter Card */}
+                    <meta name="twitter:card" content="summary_large_image" />
+                    <meta name="twitter:title" content={pageTitle} />
+                    <meta name="twitter:description" content={metaDescription} />
+                    <meta name="twitter:image" content={metaImage} />
                 </Head>
 
                 {/* Navbar Starts */}

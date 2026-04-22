@@ -22,7 +22,7 @@ export const BlogItem: FunctionComponent<Props> = ({ blog }) => {
                                 objectFit="cover"
                                 src={blog.coverImage}
                                 className="rounded-lg hover:cursor-pointer"
-                                alt={""}
+                                alt={blog.title}
                             />
                         </div>
                     </a>
