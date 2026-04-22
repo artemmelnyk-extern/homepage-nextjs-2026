@@ -1,5 +1,11 @@
 [
   {
+    "slug": "2026-LLM-Wiki-Knowledge-Ingestion",
+    "title": "Building a Structured LLM Wiki from Scientific Sources",
+    "description": "A practical workflow for building a structured LLM knowledge base using Obsidian, Claude Code, and curated scientific sources.",
+    "category": "blogs"
+  },
+  {
     "slug": "2026-01-18-STM32F334C8T6-CAN-NMEA2000-Implementation",
     "title": "Implementing NMEA 2000 Temperature Telemetry on STM32F334",
     "description": "Building a dual-message CAN bus system with NMEA 2000 PGN 130312 compliance for industrial temperature monitoring on STM32 microcontroller.",

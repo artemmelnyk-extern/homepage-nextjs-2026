@@ -5,6 +5,7 @@ description: "Building a dual-message CAN bus system with NMEA 2000 PGN 130312 c
 coverImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800"
 authorImage: "/avatars/Artem-Melnyk.jpeg"
 authorName: "Artem Melnyk"
+tags: ["Embedded", "CAN Bus", "STM32", "C++"]
 ---
 
 # Implementing NMEA 2000 Temperature Telemetry on STM32F334

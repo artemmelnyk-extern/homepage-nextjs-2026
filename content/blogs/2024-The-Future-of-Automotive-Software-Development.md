@@ -5,6 +5,7 @@ author: Artem Melnyk
 authorImage: https://melnyk.fr/img/melnyk.jpg
 coverImage: "img/2024-12-22-The-Future-of-Automotive-Software-Development.jpg"
 date: "2024-12-22"
+tags: ["Automotive", "EV", "Software Engineering"]
 ---
 # The Future of Automotive Software Development: Navigating Innovation in Electric Vehicles
 

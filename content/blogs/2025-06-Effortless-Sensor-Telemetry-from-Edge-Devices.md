@@ -5,6 +5,7 @@ author: Artem Melnyk
 authorImage: https://melnyk.fr/img/melnyk.jpg
 coverImage: "img/2024-12-22-Transforming-Healthcare-with-AI.jpg"
 date: "2025-06-25"
+tags: ["C++", "IoT", "Edge Computing"]
 ---
 
 # 🚀 Introducing Sensor Data Uploader: Effortless Sensor Telemetry from Edge Devices

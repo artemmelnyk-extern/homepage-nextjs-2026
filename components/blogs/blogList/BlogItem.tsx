@@ -28,7 +28,11 @@ export const BlogItem: FunctionComponent<Props> = ({ blog }) => {
                     </a>
                 </Link>
             </div>
-            <div className="mt-4 flex justify-between">
+            <div className="mt-4">
+                <div className="flex items-center justify-between text-xs text-gray-400 mb-1">
+                    <time dateTime={blog.date}>{blog.date}</time>
+                    {blog.readingTime && <span>{blog.readingTime} min read</span>}
+                </div>
                 <div>
                     <h3 className="text-sm text-gray-700 font-bold">
                         <span aria-hidden="true" className="inset-0" />
@@ -37,6 +41,15 @@ export const BlogItem: FunctionComponent<Props> = ({ blog }) => {
                     <p className="mt-1 text-sm text-gray-500">
                         {shortify(blog.description)}
                     </p>
+                    {blog.tags && blog.tags.length > 0 && (
+                        <div className="mt-2 flex flex-wrap gap-1">
+                            {blog.tags.map(tag => (
+                                <span key={tag} className="inline-block bg-indigo-50 text-indigo-700 text-xs px-2 py-0.5 rounded-full">
+                                    {tag}
+                                </span>
+                            ))}
+                        </div>
+                    )}
                 </div>
             </div>
             <Link

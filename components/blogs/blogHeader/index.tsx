@@ -33,6 +33,12 @@ const BlogHeader: FunctionComponent<Props> = ({ blog }) => {
                         </p>
                         <div className="flex space-x-1 text-sm text-gray-500">
                             <time dateTime={blog.date}>{blog.date}</time>
+                            {blog.readingTime && (
+                                <>
+                                    <span aria-hidden="true">&middot;</span>
+                                    <span>{blog.readingTime} min read</span>
+                                </>
+                            )}
                         </div>
                     </div>
                 </div>
@@ -42,6 +48,15 @@ const BlogHeader: FunctionComponent<Props> = ({ blog }) => {
             </div>
             <h1 className="font-bold text-4xl mb-1">{blog.title}</h1>
             <h2 className="blog-detail-header-subtitle mb-2 text-xl text-gray-600">{blog.description}</h2>
+            {blog.tags && blog.tags.length > 0 && (
+                <div className="flex flex-wrap gap-2 mb-4">
+                    {blog.tags.map(tag => (
+                        <span key={tag} className="inline-block bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded-full">
+                            {tag}
+                        </span>
+                    ))}
+                </div>
+            )}
             <div className="h-96 bg-black mx-auto w-full relative">
                 <Image
                     priority

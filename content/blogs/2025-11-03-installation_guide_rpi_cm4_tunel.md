@@ -5,6 +5,7 @@ description: " Raspberry Pi SSH Access via VPS - Installation Guide"
 coverImage: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
 authorImage: "/avatars/Artem-Melnyk.jpeg"
 authorName: "Artem Melnyk"
+tags: ["Raspberry Pi", "SSH", "Linux", "DevOps"]
 ---
 
 

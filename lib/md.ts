@@ -18,7 +18,9 @@ const getFileNames = (dir: string): string[] => {
 const getItemInPath = (filePath: string): MarkdownItem => {
     const fileContent = fs.readFileSync(filePath, "utf-8");
     const { data, content } = matter(fileContent);
-    return { ...data, content } as MarkdownItem;
+    const wordCount = content.trim().split(/\s+/).filter(Boolean).length;
+    const readingTime = Math.max(1, Math.ceil(wordCount / 200));
+    return { ...data, content, readingTime } as MarkdownItem;
 }
 
 const getAllItems = (fileNames: string[], get: (name: string) => MarkdownItem) => {

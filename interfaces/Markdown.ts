@@ -8,6 +8,8 @@ export interface MarkdownItem {
     slug : string;
     date : string;
     image : string;
+    tags?: string[];
+    readingTime?: number;
 }
 
 export interface MarkdownContent {

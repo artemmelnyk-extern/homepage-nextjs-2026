@@ -1,6 +1,6 @@
 #!/bin/bash
 
-HOST="ftp.cluster029.hosting.ovh.net"
+HOST="ftp.cluster129.hosting.ovh.net"
 USER="melnyka"
 LOCAL_DIR="./out"
 REMOTE_DIR="/www"

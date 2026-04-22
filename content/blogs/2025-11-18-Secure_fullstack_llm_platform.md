@@ -5,6 +5,7 @@ description: "Full installation guide for a hardened LLM platform using Ollama, 
 coverImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800"
 authorImage: "/avatars/Artem-Melnyk.jpeg"
 authorName: "Artem Melnyk"
+tags: ["AI", "DevOps", "Security", "Linux"]
 ---
 
 # Building a Secure Full-Stack LLM Platform on iarium.com
