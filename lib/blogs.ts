@@ -21,8 +21,7 @@ const getBlog = (fileName: string): Blog => {
 
 const getBlogBySlug = (slug: string) => {
     const fileName = slug + ".md";
-    console.log(fileName);
-    
+    if (process.env.NODE_ENV === 'development') console.log(fileName);
     return getBlog(fileName);
 }
 

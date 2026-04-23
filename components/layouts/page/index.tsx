@@ -8,7 +8,7 @@ const navigation = [
     { name: 'Portfolio', href: '/portfolios' },
 ]
 
-const SITE_URL = 'https://melnyk.ovh';
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://melnyk.ovh';
 
 type Props = {
     pageTitle: string;

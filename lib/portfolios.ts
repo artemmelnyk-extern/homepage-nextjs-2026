@@ -25,8 +25,7 @@ const getPortfolios = (): Portfolio[] => {
 
 const getPortfolioBySlug = (slug: string) => {
     const fileName = slug + ".md";
-    console.log(fileName);
-    
+    if (process.env.NODE_ENV === 'development') console.log(fileName);
     return getPortfolio(fileName);
 }
 

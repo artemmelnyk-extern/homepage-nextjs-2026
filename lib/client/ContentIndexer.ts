@@ -24,7 +24,7 @@ class ContentIndexer {
     }
 
     private buildIndex() {
-        console.log("Building Search Index!");
+        if (process.env.NODE_ENV === 'development') console.log("Building Search Index!");
         this.searchEngine = new JsSearch.Search("slug");
         this.searchEngine.addIndex("title");
         this.searchEngine.addIndex("description");

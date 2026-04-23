@@ -20,6 +20,8 @@ const ContactForm = () => {
     message: '',
   });
   
+  const [honeypot, setHoneypot] = useState('');
+  const [lastSubmit, setLastSubmit] = useState(0);
   const [status, setStatus] = useState<FormStatus>({ type: null, message: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -30,8 +32,19 @@ const ContactForm = () => {
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
+
+    // Honeypot: bots fill hidden fields, humans don't
+    if (honeypot.length > 0) return;
+
+    // Rate limit: prevent resubmission within 5 seconds
+    if (Date.now() - lastSubmit < 5000) {
+      setStatus({ type: 'error', message: 'Please wait a moment before submitting again.' });
+      return;
+    }
+
     setIsSubmitting(true);
     setStatus({ type: null, message: '' });
+    setLastSubmit(Date.now());
 
     try {
       const response = await fetch('/contact.php', {
@@ -63,6 +76,19 @@ const ContactForm = () => {
   return (
     <div className="max-w-2xl mx-auto">
       <form onSubmit={handleSubmit} className="space-y-6">
+        {/* Honeypot: hidden from real users, bots fill it in */}
+        <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', opacity: 0, pointerEvents: 'none', tabIndex: -1 } as React.CSSProperties}>
+          <label htmlFor="website">Website (leave blank)</label>
+          <input
+            type="text"
+            id="website"
+            name="website"
+            value={honeypot}
+            onChange={e => setHoneypot(e.target.value)}
+            autoComplete="off"
+            tabIndex={-1}
+          />
+        </div>
         <div>
           <label htmlFor="name" className="block text-sm font-medium text-gray-700">
             Name

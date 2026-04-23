@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const SITE_URL = 'https://melnyk.ovh';
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://melnyk.ovh';
 const OUT_DIR = path.join(process.cwd(), 'out');
 
 const slugsFrom = (dir) =>
