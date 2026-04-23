@@ -2,7 +2,7 @@
 title: "Building a Structured LLM Wiki from Scientific Sources"
 date: "2026-04-22"
 description: "A practical workflow for building a structured LLM knowledge base using Obsidian, Claude Code, and curated scientific sources."
-coverImage: "REPLACE_WITH_SORA_IMAGE_URL"
+coverImage: "https://images.unsplash.com/photo-1655720828018-edd2daec9349?w=800"
 authorImage: "/avatars/Artem-Melnyk.jpeg"
 authorName: "Artem Melnyk"
 tags: ["AI", "LLM", "Knowledge Management"]

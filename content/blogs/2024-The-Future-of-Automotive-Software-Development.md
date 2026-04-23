@@ -1,9 +1,9 @@
 ---
 title: The Future of Automotive Software Development
 description: The automotive industry is undergoing a profound transformation, driven by the rapid adoption of electric vehicles (EVs) and the integration of advanced software systems.
-author: Artem Melnyk
-authorImage: https://melnyk.fr/img/melnyk.jpg
-coverImage: "img/2024-12-22-The-Future-of-Automotive-Software-Development.jpg"
+authorName: "Artem Melnyk"
+authorImage: "/avatars/Artem-Melnyk.jpeg"
+coverImage: "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800"
 date: "2024-12-22"
 tags: ["Automotive", "EV", "Software Engineering"]
 ---

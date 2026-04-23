@@ -1,9 +1,9 @@
 ---
 title: Transforming Healthcare with AI
 description: Healthcare is on the cusp of a technological revolution, with artificial intelligence (AI) at its forefront.
-author: Artem Melnyk
-authorImage: https://melnyk.fr/img/melnyk.jpg
-coverImage: "img/2024-12-22-Transforming-Healthcare-with-AI.jpg"
+authorName: "Artem Melnyk"
+authorImage: "/avatars/Artem-Melnyk.jpeg"
+coverImage: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800"
 date: "2024-12-22"
 tags: ["AI", "Healthcare"]
 ---

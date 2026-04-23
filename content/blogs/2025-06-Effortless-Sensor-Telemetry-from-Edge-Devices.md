@@ -1,9 +1,9 @@
 ---
 title: A modern C++17 utility that collect PC sensors data and upload as a file via HTTP POST 
 description: Runs a shell command to collect sensor or system output
-author: Artem Melnyk
-authorImage: https://melnyk.fr/img/melnyk.jpg
-coverImage: "img/2024-12-22-Transforming-Healthcare-with-AI.jpg"
+authorName: "Artem Melnyk"
+authorImage: "/avatars/Artem-Melnyk.jpeg"
+coverImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800"
 date: "2025-06-25"
 tags: ["C++", "IoT", "Edge Computing"]
 ---
