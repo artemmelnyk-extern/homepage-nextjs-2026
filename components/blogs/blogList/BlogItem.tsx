@@ -13,19 +13,17 @@ export const BlogItem: FunctionComponent<Props> = ({ blog }) => {
     return (
         <div className="group">
             <div className="h-80 aspect-w-1 aspect-h-1 w-full rounded-md bg-gray-200 group-hover:opacity-75 lg:aspect-none lg:h-40">
-                <Link legacyBehavior href={`/blogs/${blog.slug}`}>
-                    <a>
+                <Link href={`/blogs/${blog.slug}`}>
                         <div className="relative h-80 aspect-w-1 aspect-h-1 w-full rounded-md bg-gray-200 group-hover:opacity-75 lg:aspect-none lg:h-40">
                             <Image
                                 priority
-                                layout="fill"
-                                objectFit="cover"
+                                fill
+                                style={{ objectFit: 'cover' }}
                                 src={blog.coverImage}
                                 className="rounded-lg hover:cursor-pointer"
                                 alt={blog.title}
                             />
                         </div>
-                    </a>
                 </Link>
             </div>
             <div className="mt-4">
@@ -53,11 +51,9 @@ export const BlogItem: FunctionComponent<Props> = ({ blog }) => {
                 </div>
             </div>
             <Link
-                legacyBehavior
-                href={`/blogs/${blog.slug}`}>
-                <a className="text-sm font-bold text-gray-700">
+                href={`/blogs/${blog.slug}`}
+                className="text-sm font-bold text-gray-700">
                     Read More
-                </a>
             </Link>
         </div>
     )

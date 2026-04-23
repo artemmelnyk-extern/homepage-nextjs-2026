@@ -17,10 +17,10 @@ const BlogHeader: FunctionComponent<Props> = ({ blog }) => {
                             <div className="relative h-10 w-10 !mb-0" >
                                 {<Image
                                     priority
-                                    layout="fill"
-                                    objectFit="cover"
+                                    fill
+                                    style={{ objectFit: 'cover' }}
                                     className="rounded-full"
-                                    src={blog.authorImage} alt=""
+                                    src={blog.authorImage} alt={`${blog.authorName} avatar`}
                                 />}
                             </div>
                         </a>
@@ -60,8 +60,8 @@ const BlogHeader: FunctionComponent<Props> = ({ blog }) => {
             <div className="h-96 bg-black mx-auto w-full relative">
                 <Image
                     priority
-                    layout="fill"
-                    objectFit="cover"
+                    fill
+                    style={{ objectFit: 'cover' }}
                     src={blog.coverImage} alt={blog.title} />
             </div>
         </div>

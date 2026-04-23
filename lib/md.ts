@@ -2,9 +2,12 @@ import fs from "fs";
 import { join } from "path";
 import matter from "gray-matter";
 import { ContentItemName, MarkdownContent, MarkdownItem, SearchContent } from "../interfaces/Markdown";
-import { remark } from "remark";
-import html from "remark-html";
+import { unified } from "unified";
+import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
+import remarkRehype from "remark-rehype";
+import rehypeSanitize from "rehype-sanitize";
+import rehypeStringify from "rehype-stringify";
 import { Blog } from "@interfaces/Blog";
 
 const getDir = (path: string): string => {
@@ -31,7 +34,13 @@ const getAllItems = (fileNames: string[], get: (name: string) => MarkdownItem) =
 }
 
 const markdownToHtml = async (markdown: string) => {
-    const result = await remark().use(html).use(remarkGfm).process(markdown);
+    const result = await unified()
+        .use(remarkParse)
+        .use(remarkGfm)
+        .use(remarkRehype)
+        .use(rehypeSanitize)
+        .use(rehypeStringify)
+        .process(markdown);
     return result.toString();
 }
 

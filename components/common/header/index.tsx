@@ -16,27 +16,6 @@ const Header = () => {
                    I have expertise in modern and secure C++, Python, and Android development, with a strong background in robotics software with
                    <strong> ROS/ROS2 robotics and automotive software</strong>.<br /><br />
                 </p>
-
-                {false &&
-                    <div className="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
-                        <div className="rounded-md shadow">
-                            <a
-                                href="#"
-                                className="flex w-full items-center justify-center rounded-md border border-transparent bg-indigo-600 px-8 py-3 text-base font-medium text-white hover:bg-indigo-700 md:py-4 md:px-10 md:text-lg"
-                            >
-                                My Portfolio
-                            </a>
-                        </div>
-                        <div className="mt-3 sm:mt-0 sm:ml-3">
-                            <a
-                                href="#"
-                                className="flex w-full items-center justify-center rounded-md border border-transparent bg-indigo-100 px-8 py-3 text-base font-medium text-indigo-700 hover:bg-indigo-200 md:py-4 md:px-10 md:text-lg"
-                            >
-                                CV
-                            </a>
-                        </div>
-                    </div>
-                }
             </div>
         </main>
     );

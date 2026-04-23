@@ -8,7 +8,7 @@ import { Blog } from '@interfaces/Blog';
 import { saveSearchData } from '@lib/md';
 import { getPortfolios } from '@lib/portfolios';
 import { Portfolio } from '@interfaces/Portfolio';
-import AnimatedLines from "@components/AnimatedLines";
+
 import Testimonials from "@components/Testimonials";
 
 
@@ -23,14 +23,10 @@ type Props = {
 const Home: NextPage<Props> = ({ blogs, portfolios }) => {
   return (
     <BaseLayout>
-      {/* Animated Background */}
-
       <h2 className="text-2xl font-bold tracking-tight text-gray-900">
         Newest Blogs
-        <Link legacyBehavior href="/blogs">
-          <a className='text-sm ml-1 text-indigo-600'>
-            (See All)
-          </a>
+        <Link href="/blogs" className='text-sm ml-1 text-indigo-600'>
+          (See All)
         </Link>
       </h2>
       <BlogList blogs={blogs} />
@@ -38,10 +34,8 @@ const Home: NextPage<Props> = ({ blogs, portfolios }) => {
       <br />
       <h2 className="text-2xl font-bold tracking-tight text-gray-900">
         Portfolios
-        <Link legacyBehavior href="/portfolios">
-          <a className='text-sm ml-1 text-indigo-600'>
-            (See All)
-          </a>
+        <Link href="/portfolios" className='text-sm ml-1 text-indigo-600'>
+          (See All)
         </Link>
       </h2>
       <PortfolioList portfolios={portfolios} />

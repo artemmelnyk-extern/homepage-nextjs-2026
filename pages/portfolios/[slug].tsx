@@ -21,9 +21,10 @@ const PortfolioDetail: NextPage<Props> = ({ portfolio }) => {
                         </div>
                         <div className="mt-4 lg:row-span-3 lg:mt-0 relative">
                             <Image
-                                layout="fill"
-                                className="h-56 w-full object-cover sm:h-72 md:h-96 lg:h-full lg:w-full"
-                                alt=""
+                                fill
+                                style={{ objectFit: 'cover' }}
+                                className="h-56 w-full sm:h-72 md:h-96 lg:h-full lg:w-full"
+                                alt={portfolio.title}
                                 src={portfolio.coverImage}
                             />
                         </div>
